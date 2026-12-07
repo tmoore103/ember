@@ -1,20 +1,16 @@
 {
-  "updated": "2026-11-30T18:44:11.967567Z",
+  "updated": "2026-12-07T18:47:50.789484Z",
   "tickers": {
     "QQQ": {
       "name": "Invesco QQQ Trust",
       "lev": false,
       "category": "broad-market",
       "category_label": "Broad-market index",
-      "cagr": 19.64,
-      "stddev": 22.99,
-      "yield": 0.47,
+      "cagr": 19.27,
+      "stddev": 23.0,
+      "yield": 0.48,
       "ret22": -33.22,
       "prices": [
-        [
-          "2016-11-30",
-          109.8
-        ],
         [
           "2016-12-31",
           111.05
@@ -493,28 +489,28 @@
         ],
         [
           "2026-11-30",
-          659.83
+          658.15
+        ],
+        [
+          "2026-12-31",
+          644.12
         ]
       ],
       "description": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also...",
       "inception": "1999-03-10",
       "expense_ratio": null,
-      "avg_volume": 43928904
+      "avg_volume": 45158611
     },
     "VUG": {
       "name": "Vanguard Morningstar Growth ETF",
       "lev": false,
       "category": "broad-market",
       "category_label": "Broad-market index",
-      "cagr": 16.99,
-      "stddev": 21.97,
-      "yield": 0.42,
+      "cagr": 16.5,
+      "stddev": 21.98,
+      "yield": 0.44,
       "ret22": -33.61,
       "prices": [
-        [
-          "2016-11-30",
-          17.05
-        ],
         [
           "2016-12-31",
           17.25
@@ -993,28 +989,28 @@
         ],
         [
           "2026-11-30",
-          81.88
+          81.87
+        ],
+        [
+          "2026-12-31",
+          79.44
         ]
       ],
       "description": "The fund manager employs an indexing investment approach designed to track the performance of the target index, a broadly diversified index made up of the growth stocks of large U.S. companies, as determined by the index provider. Under normal circumstances, it invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the stocks that make up the...",
       "inception": "2004-01-26",
       "expense_ratio": null,
-      "avg_volume": 6954988
+      "avg_volume": 7154688
     },
     "SPYG": {
       "name": "State Street SPDR Portfolio S&P 500 Growth ETF",
       "lev": false,
       "category": "broad-market",
       "category_label": "Broad-market index",
-      "cagr": 16.76,
-      "stddev": 21.23,
-      "yield": 0.53,
+      "cagr": 16.25,
+      "stddev": 21.25,
+      "yield": 0.55,
       "ret22": -29.95,
       "prices": [
-        [
-          "2016-11-30",
-          23.46
-        ],
         [
           "2016-12-31",
           23.81
@@ -1493,28 +1489,28 @@
         ],
         [
           "2026-11-30",
-          110.43
+          110.29
+        ],
+        [
+          "2026-12-31",
+          107.1
         ]
       ],
       "description": "The fund generally invests substantially all, but at least 80%, of its total assets in the securities comprising the index. The index measures the performance of the large-capitalization growth segment of the U.S. equity market. It is non-diversified.",
       "inception": "2000-09-25",
       "expense_ratio": null,
-      "avg_volume": 2798312
+      "avg_volume": 2878284
     },
     "OEF": {
       "name": "iShares S&P 100 ETF",
       "lev": false,
       "category": "broad-market",
       "category_label": "Broad-market index",
-      "cagr": 15.67,
-      "stddev": 18.76,
-      "yield": 0.91,
+      "cagr": 15.18,
+      "stddev": 18.77,
+      "yield": 0.93,
       "ret22": -21.92,
       "prices": [
-        [
-          "2016-11-30",
-          83.99
-        ],
         [
           "2016-12-31",
           86.08
@@ -1993,28 +1989,28 @@
         ],
         [
           "2026-11-30",
-          359.92
+          359.15
+        ],
+        [
+          "2026-12-31",
+          351.06
         ]
       ],
       "description": "The fund seeks to track the investment results of the S&P 100\u00ae (the \u201cunderlying index\u201d), which measures the performance of the large-capitalization sector of the U.S. equity market. It is a subset of the S&P 500\u00ae (the \u201cParent Index\u201d) and consists of blue chip stocks from a diverse range of industries in the Parent Index with exchange listed options. The underlying index is a product of S&P Dow...",
       "inception": "2000-10-23",
       "expense_ratio": null,
-      "avg_volume": 218892
+      "avg_volume": 226738
     },
     "MGC": {
       "name": "Vanguard Morningstar Mega Cap ETF",
       "lev": false,
       "category": "broad-market",
       "category_label": "Broad-market index",
-      "cagr": 15.35,
-      "stddev": 18.5,
-      "yield": 0.96,
+      "cagr": 14.9,
+      "stddev": 18.51,
+      "yield": 0.98,
       "ret22": -20.55,
       "prices": [
-        [
-          "2016-11-30",
-          64.28
-        ],
         [
           "2016-12-31",
           65.69
@@ -2493,28 +2489,28 @@
         ],
         [
           "2026-11-30",
-          268.13
+          267.72
+        ],
+        [
+          "2026-12-31",
+          262.36
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the index. The index is a float-adjusted, market-capitalization-weighted index designed to measure equity market performance of mega-capitalization stocks in the U.S. The Advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index,...",
       "inception": "2007-12-17",
       "expense_ratio": null,
-      "avg_volume": 103587
+      "avg_volume": 106860
     },
     "TECL": {
       "name": "Direxion Daily Technology Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 39.22,
-      "stddev": 75.91,
-      "yield": 7.32,
+      "cagr": 37.08,
+      "stddev": 76.02,
+      "yield": 8.22,
       "ret22": -75.03,
       "prices": [
-        [
-          "2016-11-30",
-          4.28
-        ],
         [
           "2016-12-31",
           4.53
@@ -2993,28 +2989,28 @@
         ],
         [
           "2026-11-30",
-          116.92
+          115.21
+        ],
+        [
+          "2026-12-31",
+          104.07
         ]
       ],
       "description": "The fund invests at least 80% of its net assets (plus borrowing for investment purposes) in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds (\"ETFs\") that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index includes domestic companies from the...",
       "inception": "2008-12-17",
       "expense_ratio": null,
-      "avg_volume": 848255
+      "avg_volume": 905371
     },
     "TQQQ": {
       "name": "ProShares UltraPro QQQ",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 35.42,
-      "stddev": 67.94,
-      "yield": 0.95,
+      "cagr": 34.18,
+      "stddev": 68.0,
+      "yield": 1.03,
       "ret22": -79.68,
       "prices": [
-        [
-          "2016-11-30",
-          2.45
-        ],
         [
           "2016-12-31",
           2.52
@@ -3493,28 +3489,28 @@
         ],
         [
           "2026-11-30",
-          50.83
+          50.37
+        ],
+        [
+          "2026-12-31",
+          47.01
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 100 of the largest Nasdaq-listed non-financial companies. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index...",
       "inception": "2010-02-09",
       "expense_ratio": null,
-      "avg_volume": 73819353
+      "avg_volume": 77542819
     },
     "SOXL": {
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 28.27,
-      "stddev": 106.91,
-      "yield": 0.23,
+      "cagr": 25.64,
+      "stddev": 107.21,
+      "yield": 0.28,
       "ret22": -86.48,
       "prices": [
-        [
-          "2016-11-30",
-          3.38
-        ],
         [
           "2016-12-31",
           3.63
@@ -3993,28 +3989,28 @@
         ],
         [
           "2026-11-30",
-          40.72
+          39.6
+        ],
+        [
+          "2026-12-31",
+          33.61
         ]
       ],
       "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is a rules-based, modified float-adjusted market capitalization-weighted index that tracks the performance of...",
       "inception": "2010-03-11",
       "expense_ratio": null,
-      "avg_volume": 143460022
+      "avg_volume": 161188311
     },
     "SPXL": {
       "name": "Direxion Daily S&P500 Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 26.4,
-      "stddev": 54.07,
-      "yield": 0.61,
+      "cagr": 25.0,
+      "stddev": 54.09,
+      "yield": 0.64,
       "ret22": -57.31,
       "prices": [
-        [
-          "2016-11-30",
-          23.01
-        ],
         [
           "2016-12-31",
           24.39
@@ -4493,28 +4489,28 @@
         ],
         [
           "2026-11-30",
-          239.44
+          237.56
+        ],
+        [
+          "2026-12-31",
+          226.71
         ]
       ],
       "description": "The fund, under normal circumstances, invests at least 80% of its net assets (plus borrowing for investment purposes) in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds (\"ETFs\") that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is designed to...",
       "inception": "2008-11-05",
       "expense_ratio": null,
-      "avg_volume": 2093596
+      "avg_volume": 2148077
     },
     "UPRO": {
       "name": "ProShares UltraPro S&P500",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 26.22,
-      "stddev": 54.4,
-      "yield": 0.9,
+      "cagr": 24.84,
+      "stddev": 54.41,
+      "yield": 0.95,
       "ret22": -57.59,
       "prices": [
-        [
-          "2016-11-30",
-          12.19
-        ],
         [
           "2016-12-31",
           12.92
@@ -4993,28 +4989,28 @@
         ],
         [
           "2026-11-30",
-          125.08
+          124.26
+        ],
+        [
+          "2026-12-31",
+          118.46
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 500 of the largest companies listed and domiciled in the U.S. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the...",
       "inception": "2009-06-23",
       "expense_ratio": null,
-      "avg_volume": 2493146
+      "avg_volume": 2531071
     },
     "UDOW": {
       "name": "ProShares UltraPro Dow30",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 19.87,
-      "stddev": 52.23,
-      "yield": 1.14,
+      "cagr": 18.84,
+      "stddev": 52.22,
+      "yield": 1.17,
       "ret22": -33.73,
       "prices": [
-        [
-          "2016-11-30",
-          9.95
-        ],
         [
           "2016-12-31",
           10.98
@@ -5493,28 +5489,28 @@
         ],
         [
           "2026-11-30",
-          60.94
+          60.47
+        ],
+        [
+          "2026-12-31",
+          59.49
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of some of the largest U.S. companies. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or in instruments with...",
       "inception": "2010-02-09",
       "expense_ratio": null,
-      "avg_volume": 2138690
+      "avg_volume": 2146219
     },
     "FAS": {
       "name": "Direxion Daily Financial Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 18.28,
-      "stddev": 61.39,
-      "yield": 8.83,
+      "cagr": 16.57,
+      "stddev": 61.37,
+      "yield": 9.18,
       "ret22": -44.8,
       "prices": [
-        [
-          "2016-11-30",
-          30.87
-        ],
         [
           "2016-12-31",
           34.12
@@ -5993,28 +5989,28 @@
         ],
         [
           "2026-11-30",
-          165.49
+          163.97
+        ],
+        [
+          "2026-12-31",
+          159.3
         ]
       ],
       "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index includes securities of companies from the following industries: financial services; insurance; banks; capital...",
       "inception": "2008-11-06",
       "expense_ratio": null,
-      "avg_volume": 414982
+      "avg_volume": 403330
     },
     "TNA": {
       "name": "Direxion Daily Small Cap Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": 1.78,
-      "stddev": 68.62,
-      "yield": 0.34,
+      "cagr": 0.6,
+      "stddev": 68.61,
+      "yield": 0.35,
       "ret22": -63.77,
       "prices": [
-        [
-          "2016-11-30",
-          44.35
-        ],
         [
           "2016-12-31",
           48.07
@@ -6493,28 +6489,28 @@
         ],
         [
           "2026-11-30",
-          52.89
+          52.62
+        ],
+        [
+          "2026-12-31",
+          51.67
         ]
       ],
       "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds (\"ETFs\") that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index measures the performance of approximately 2,000 small-capitalization companies in...",
       "inception": "2008-11-05",
       "expense_ratio": null,
-      "avg_volume": 5031349
+      "avg_volume": 5085036
     },
     "NUGT": {
       "name": "Direxion Daily Gold Miners Index Bull 2X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": -2.91,
-      "stddev": 85.98,
-      "yield": 1.01,
+      "cagr": -2.98,
+      "stddev": 85.95,
+      "yield": 0.93,
       "ret22": -28.66,
       "prices": [
-        [
-          "2016-11-30",
-          148.66
-        ],
         [
           "2016-12-31",
           143.22
@@ -6993,28 +6989,28 @@
         ],
         [
           "2026-11-30",
-          110.67
+          109.35
+        ],
+        [
+          "2026-12-31",
+          119.59
         ]
       ],
       "description": "The index is comprised of publicly traded common stocks, ADRs or global depositary receipts of companies that operate globally in both developed and emerging markets, and the index provider defines as involved primarily in mining for gold and, to a lesser extent, in mining for silver. The fund invests at least 80% of its net assets in financial instruments, that, in combination, provide 2X...",
       "inception": "2010-12-08",
       "expense_ratio": null,
-      "avg_volume": 727303
+      "avg_volume": 723900
     },
     "LABU": {
       "name": "Direxion Daily S&P Biotech Bull 3X Shares",
       "lev": true,
       "category": "3x-leveraged",
       "category_label": "3x leveraged equity",
-      "cagr": -10.51,
-      "stddev": 95.11,
-      "yield": 0.37,
+      "cagr": -9.65,
+      "stddev": 95.01,
+      "yield": 0.36,
       "ret22": -82.01,
       "prices": [
-        [
-          "2016-11-30",
-          738.83
-        ],
         [
           "2016-12-31",
           609.4
@@ -7493,28 +7489,28 @@
         ],
         [
           "2026-11-30",
-          243.32
+          252.2
+        ],
+        [
+          "2026-12-31",
+          253.3
         ]
       ],
       "description": "The fund, under normal circumstances, invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is designed to measure the performance of the biotechnology sub-industry based on...",
       "inception": "2015-05-28",
       "expense_ratio": null,
-      "avg_volume": 379311
+      "avg_volume": 375766
     },
     "USD": {
       "name": "ProShares Ultra Semiconductors",
       "lev": true,
       "category": "2x-leveraged",
       "category_label": "2x leveraged equity",
-      "cagr": 42.2,
-      "stddev": 73.22,
-      "yield": 0.94,
+      "cagr": 39.5,
+      "stddev": 73.42,
+      "yield": 1.13,
       "ret22": -69.75,
       "prices": [
-        [
-          "2016-11-30",
-          1.3
-        ],
         [
           "2016-12-31",
           1.36
@@ -7993,28 +7989,28 @@
         ],
         [
           "2026-11-30",
-          44.04
+          43.68
+        ],
+        [
+          "2026-12-31",
+          36.62
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the stock performance of U.S. companies in the semiconductors sub-sector. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or...",
       "inception": "2007-01-30",
       "expense_ratio": null,
-      "avg_volume": 938692
+      "avg_volume": 1002941
     },
     "ROM": {
       "name": "ProShares Ultra Technology",
       "lev": true,
       "category": "2x-leveraged",
       "category_label": "2x leveraged equity",
-      "cagr": 33.43,
-      "stddev": 52.05,
+      "cagr": 32.24,
+      "stddev": 52.12,
       "yield": 0.04,
       "ret22": -64.26,
       "prices": [
-        [
-          "2016-11-30",
-          1.95
-        ],
         [
           "2016-12-31",
           2.0
@@ -8493,28 +8489,28 @@
         ],
         [
           "2026-11-30",
-          34.95
+          34.64
+        ],
+        [
+          "2026-12-31",
+          32.47
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of information technology companies included in the S&P 500 Index. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the...",
       "inception": "2007-01-30",
       "expense_ratio": null,
-      "avg_volume": 169049
+      "avg_volume": 179833
     },
     "QLD": {
       "name": "ProShares Ultra QQQ",
       "lev": true,
       "category": "2x-leveraged",
       "category_label": "2x leveraged equity",
-      "cagr": 30.39,
-      "stddev": 45.89,
-      "yield": 0.17,
+      "cagr": 29.56,
+      "stddev": 45.93,
+      "yield": 0.18,
       "ret22": -61.33,
       "prices": [
-        [
-          "2016-11-30",
-          5.19
-        ],
         [
           "2016-12-31",
           5.3
@@ -8993,28 +8989,28 @@
         ],
         [
           "2026-11-30",
-          73.71
+          73.35
+        ],
+        [
+          "2026-12-31",
+          70.1
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 100 of the largest Nasdaq-listed non-financial companies. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index...",
       "inception": "2006-06-19",
       "expense_ratio": null,
-      "avg_volume": 5856734
+      "avg_volume": 6058406
     },
     "SSO": {
       "name": "ProShares Ultra S&P500",
       "lev": true,
       "category": "2x-leveraged",
       "category_label": "2x leveraged equity",
-      "cagr": 21.91,
-      "stddev": 36.32,
-      "yield": 0.76,
+      "cagr": 21.02,
+      "stddev": 36.33,
+      "yield": 0.78,
       "ret22": -39.7,
       "prices": [
-        [
-          "2016-11-30",
-          8.69
-        ],
         [
           "2016-12-31",
           9.04
@@ -9493,28 +9489,28 @@
         ],
         [
           "2026-11-30",
-          63.01
+          62.74
+        ],
+        [
+          "2026-12-31",
+          60.77
         ]
       ],
       "description": "The fund invests in financial instruments that the advisors believe, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 500 of the largest companies listed and domiciled in the U.S. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or...",
       "inception": "2006-06-19",
       "expense_ratio": null,
-      "avg_volume": 4406985
+      "avg_volume": 4423228
     },
     "DDM": {
       "name": "ProShares Ultra Dow30",
       "lev": true,
       "category": "2x-leveraged",
       "category_label": "2x leveraged equity",
-      "cagr": 17.41,
-      "stddev": 35.07,
-      "yield": 1.02,
+      "cagr": 16.74,
+      "stddev": 35.06,
+      "yield": 1.04,
       "ret22": -20.51,
       "prices": [
-        [
-          "2016-11-30",
-          12.13
-        ],
         [
           "2016-12-31",
           12.97
@@ -9993,28 +9989,28 @@
         ],
         [
           "2026-11-30",
-          60.4
+          60.19
+        ],
+        [
+          "2026-12-31",
+          59.47
         ]
       ],
       "description": "The index is designed to measure the performance of some of the largest U.S. companies. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or in instruments with similar economic characteristics. The fund is non-diversified.",
       "inception": "2006-06-19",
       "expense_ratio": null,
-      "avg_volume": 247687
+      "avg_volume": 249579
     },
     "SMH": {
       "name": "VanEck Semiconductor ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 30.18,
-      "stddev": 34.69,
-      "yield": 0.24,
+      "cagr": 29.24,
+      "stddev": 34.77,
+      "yield": 0.26,
       "ret22": -34.97,
       "prices": [
-        [
-          "2016-11-30",
-          32.37
-        ],
         [
           "2016-12-31",
           32.89
@@ -10493,28 +10489,28 @@
         ],
         [
           "2026-11-30",
-          452.25
+          449.22
+        ],
+        [
+          "2026-12-31",
+          424.07
         ]
       ],
       "description": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes common stocks and depositary receipts of U.S. exchange-listed companies in the semiconductor industry. Such companies may include medium-capitalization companies and foreign companies that are listed on a U.S. exchange. The fund is non-diversified.",
       "inception": "2011-12-20",
       "expense_ratio": null,
-      "avg_volume": 9479746
+      "avg_volume": 9764187
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 27.7,
-      "stddev": 36.12,
-      "yield": 0.3,
+      "cagr": 26.93,
+      "stddev": 36.21,
+      "yield": 0.32,
       "ret22": -36.35,
       "prices": [
-        [
-          "2016-11-30",
-          12.07
-        ],
         [
           "2016-12-31",
           12.44
@@ -10993,28 +10989,28 @@
         ],
         [
           "2026-11-30",
-          139.18
+          137.91
+        ],
+        [
+          "2026-12-31",
+          132.18
         ]
       ],
       "description": "The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the component securities of its index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. The fund is non-diversified.",
       "inception": "2001-07-10",
       "expense_ratio": null,
-      "avg_volume": 31850180
+      "avg_volume": 33175185
     },
     "VGT": {
       "name": "Vanguard Information Technology Index Fund ETF Shares",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 22.69,
-      "stddev": 25.57,
-      "yield": 0.44,
+      "cagr": 22.13,
+      "stddev": 25.6,
+      "yield": 0.46,
       "ret22": -30.28,
       "prices": [
-        [
-          "2016-11-30",
-          13.79
-        ],
         [
           "2016-12-31",
           13.97
@@ -11493,28 +11489,28 @@
         ],
         [
           "2026-11-30",
-          106.59
+          106.08
+        ],
+        [
+          "2026-12-31",
+          102.95
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the index, an index made up of stocks of large, mid-size, and small U.S. companies within the information technology sector, as classified under the GICS. The Advisor attempts to replicate the target index by seeking to invest all of its assets in the stocks that make up the index, in order to hold each stock...",
       "inception": "2004-01-26",
       "expense_ratio": null,
-      "avg_volume": 5375828
+      "avg_volume": 5529238
     },
     "XLK": {
       "name": "State Street Technology Select Sector SPDR ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 22.47,
-      "stddev": 25.69,
-      "yield": 0.51,
+      "cagr": 21.86,
+      "stddev": 25.72,
+      "yield": 0.53,
       "ret22": -28.41,
       "prices": [
-        [
-          "2016-11-30",
-          21.44
-        ],
         [
           "2016-12-31",
           21.93
@@ -11993,28 +11989,28 @@
         ],
         [
           "2026-11-30",
-          162.74
+          161.85
+        ],
+        [
+          "2026-12-31",
+          157.05
         ]
       ],
       "description": "In seeking to track the performance of the index, the fund employs a replication strategy, which means that the fund typically invests in substantially all of the securities represented in the index in approximately the same proportions as the index. It generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The fund is non-diversified.",
       "inception": "1998-12-16",
       "expense_ratio": null,
-      "avg_volume": 10758063
+      "avg_volume": 11348504
     },
     "ITB": {
       "name": "iShares U.S. Home Construction ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 14.34,
+      "cagr": 13.58,
       "stddev": 30.65,
-      "yield": 1.3,
+      "yield": 1.33,
       "ret22": -24.22,
       "prices": [
-        [
-          "2016-11-30",
-          25.41
-        ],
         [
           "2016-12-31",
           25.54
@@ -12493,28 +12489,28 @@
         ],
         [
           "2026-11-30",
-          97.0
+          96.26
+        ],
+        [
+          "2026-12-31",
+          94.66
         ]
       ],
       "description": "The index measures the performance of the home construction sector of the U.S. equity market, as defined by the index provider. The fund generally will invest at least 80% of its assets in the component securities of its underlying index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. It is non-diversified.",
       "inception": "2006-05-01",
       "expense_ratio": null,
-      "avg_volume": 2536106
+      "avg_volume": 2518750
     },
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 12.61,
-      "stddev": 23.53,
-      "yield": 0.27,
+      "cagr": 12.53,
+      "stddev": 23.55,
+      "yield": 0.26,
       "ret22": 8.93,
       "prices": [
-        [
-          "2016-11-30",
-          21.65
-        ],
         [
           "2016-12-31",
           21.3
@@ -12993,1028 +12989,28 @@
         ],
         [
           "2026-11-30",
-          70.94
+          71.19
+        ],
+        [
+          "2026-12-31",
+          71.88
         ]
       ],
       "description": "The index measures the performance of the aerospace and defense sector of the U.S. equity market, as defined by SPDJI. The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the component securities of its index and may invest up to 20% of its assets in certain...",
       "inception": "2006-05-01",
       "expense_ratio": null,
-      "avg_volume": 2551142
-    },
-    "XLY": {
-      "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
-      "lev": false,
-      "category": "sector-thematic",
-      "category_label": "Sector/thematic",
-      "cagr": 12.55,
-      "stddev": 22.43,
-      "yield": 0.77,
-      "ret22": -38.05,
-      "prices": [
-        [
-          "2016-11-30",
-          36.94
-        ],
-        [
-          "2016-12-31",
-          36.96
-        ],
-        [
-          "2017-01-31",
-          38.51
-        ],
-        [
-          "2017-02-28",
-          39.21
-        ],
-        [
-          "2017-03-31",
-          40.05
-        ],
-        [
-          "2017-04-30",
-          41.01
-        ],
-        [
-          "2017-05-31",
-          41.46
-        ],
-        [
-          "2017-06-30",
-          40.94
-        ],
-        [
-          "2017-07-31",
-          41.73
-        ],
-        [
-          "2017-08-31",
-          40.95
-        ],
-        [
-          "2017-09-30",
-          41.29
-        ],
-        [
-          "2017-10-31",
-          42.17
-        ],
-        [
-          "2017-11-30",
-          44.3
-        ],
-        [
-          "2017-12-31",
-          45.39
-        ],
-        [
-          "2018-01-31",
-          49.59
-        ],
-        [
-          "2018-02-28",
-          47.87
-        ],
-        [
-          "2018-03-31",
-          46.72
-        ],
-        [
-          "2018-04-30",
-          47.84
-        ],
-        [
-          "2018-05-31",
-          48.79
-        ],
-        [
-          "2018-06-30",
-          50.55
-        ],
-        [
-          "2018-07-31",
-          51.46
-        ],
-        [
-          "2018-08-31",
-          54.09
-        ],
-        [
-          "2018-09-30",
-          54.38
-        ],
-        [
-          "2018-10-31",
-          48.88
-        ],
-        [
-          "2018-11-30",
-          50.1
-        ],
-        [
-          "2018-12-31",
-          46.11
-        ],
-        [
-          "2019-01-31",
-          50.66
-        ],
-        [
-          "2019-02-28",
-          51.33
-        ],
-        [
-          "2019-03-31",
-          53.2
-        ],
-        [
-          "2019-04-30",
-          56.11
-        ],
-        [
-          "2019-05-31",
-          51.84
-        ],
-        [
-          "2019-06-30",
-          55.89
-        ],
-        [
-          "2019-07-31",
-          56.61
-        ],
-        [
-          "2019-08-31",
-          56.07
-        ],
-        [
-          "2019-09-30",
-          56.79
-        ],
-        [
-          "2019-10-31",
-          56.86
-        ],
-        [
-          "2019-11-30",
-          57.61
-        ],
-        [
-          "2019-12-31",
-          59.2
-        ],
-        [
-          "2020-01-31",
-          59.15
-        ],
-        [
-          "2020-02-29",
-          54.67
-        ],
-        [
-          "2020-03-31",
-          46.52
-        ],
-        [
-          "2020-04-30",
-          55.3
-        ],
-        [
-          "2020-05-31",
-          58.9
-        ],
-        [
-          "2020-06-30",
-          60.71
-        ],
-        [
-          "2020-07-31",
-          65.13
-        ],
-        [
-          "2020-08-31",
-          71.35
-        ],
-        [
-          "2020-09-30",
-          70.02
-        ],
-        [
-          "2020-10-31",
-          68.11
-        ],
-        [
-          "2020-11-30",
-          74.92
-        ],
-        [
-          "2020-12-31",
-          76.74
-        ],
-        [
-          "2021-01-31",
-          77.33
-        ],
-        [
-          "2021-02-28",
-          76.92
-        ],
-        [
-          "2021-03-31",
-          80.35
-        ],
-        [
-          "2021-04-30",
-          85.54
-        ],
-        [
-          "2021-05-31",
-          82.63
-        ],
-        [
-          "2021-06-30",
-          85.49
-        ],
-        [
-          "2021-07-31",
-          86.39
-        ],
-        [
-          "2021-08-31",
-          87.93
-        ],
-        [
-          "2021-09-30",
-          86.04
-        ],
-        [
-          "2021-10-31",
-          96.45
-        ],
-        [
-          "2021-11-30",
-          98.03
-        ],
-        [
-          "2021-12-31",
-          98.17
-        ],
-        [
-          "2022-01-31",
-          88.81
-        ],
-        [
-          "2022-02-28",
-          85.2
-        ],
-        [
-          "2022-03-31",
-          88.98
-        ],
-        [
-          "2022-04-30",
-          78.34
-        ],
-        [
-          "2022-05-31",
-          74.33
-        ],
-        [
-          "2022-06-30",
-          66.27
-        ],
-        [
-          "2022-07-31",
-          78.49
-        ],
-        [
-          "2022-08-31",
-          74.97
-        ],
-        [
-          "2022-09-30",
-          68.81
-        ],
-        [
-          "2022-10-31",
-          69.58
-        ],
-        [
-          "2022-11-30",
-          70.61
-        ],
-        [
-          "2022-12-31",
-          62.56
-        ],
-        [
-          "2023-01-31",
-          72.03
-        ],
-        [
-          "2023-02-28",
-          70.5
-        ],
-        [
-          "2023-03-31",
-          72.66
-        ],
-        [
-          "2023-04-30",
-          71.84
-        ],
-        [
-          "2023-05-31",
-          73.66
-        ],
-        [
-          "2023-06-30",
-          82.67
-        ],
-        [
-          "2023-07-31",
-          84.58
-        ],
-        [
-          "2023-08-31",
-          83.11
-        ],
-        [
-          "2023-09-30",
-          78.51
-        ],
-        [
-          "2023-10-31",
-          74.18
-        ],
-        [
-          "2023-11-30",
-          82.32
-        ],
-        [
-          "2023-12-31",
-          87.36
-        ],
-        [
-          "2024-01-31",
-          83.51
-        ],
-        [
-          "2024-02-29",
-          90.1
-        ],
-        [
-          "2024-03-31",
-          90.04
-        ],
-        [
-          "2024-04-30",
-          85.99
-        ],
-        [
-          "2024-05-31",
-          86.16
-        ],
-        [
-          "2024-06-30",
-          89.5
-        ],
-        [
-          "2024-07-31",
-          92.0
-        ],
-        [
-          "2024-08-31",
-          91.82
-        ],
-        [
-          "2024-09-30",
-          98.53
-        ],
-        [
-          "2024-10-31",
-          96.81
-        ],
-        [
-          "2024-11-30",
-          109.31
-        ],
-        [
-          "2024-12-31",
-          110.53
-        ],
-        [
-          "2025-01-31",
-          114.38
-        ],
-        [
-          "2025-02-28",
-          106.39
-        ],
-        [
-          "2025-03-31",
-          97.55
-        ],
-        [
-          "2025-04-30",
-          97.45
-        ],
-        [
-          "2025-05-31",
-          105.62
-        ],
-        [
-          "2025-06-30",
-          107.59
-        ],
-        [
-          "2025-07-31",
-          109.62
-        ],
-        [
-          "2025-08-31",
-          114.72
-        ],
-        [
-          "2025-09-30",
-          118.84
-        ],
-        [
-          "2025-10-31",
-          118.99
-        ],
-        [
-          "2025-11-30",
-          117.27
-        ],
-        [
-          "2025-12-31",
-          118.67
-        ],
-        [
-          "2026-01-31",
-          120.42
-        ],
-        [
-          "2026-02-28",
-          116.14
-        ],
-        [
-          "2026-03-31",
-          108.52
-        ],
-        [
-          "2026-04-30",
-          117.86
-        ],
-        [
-          "2026-05-31",
-          120.36
-        ],
-        [
-          "2026-06-30",
-          117.02
-        ],
-        [
-          "2026-07-31",
-          115.83
-        ],
-        [
-          "2026-08-31",
-          116.33
-        ],
-        [
-          "2026-09-30",
-          108.84
-        ],
-        [
-          "2026-10-31",
-          115.38
-        ],
-        [
-          "2026-11-30",
-          120.52
-        ]
-      ],
-      "description": "The Advisor employs a replication strategy. The fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Consumer Discretionary companies by the Global Industry Classification Standard (GICS\u00ae). It is non-diversified.",
-      "inception": "1998-12-16",
-      "expense_ratio": null,
-      "avg_volume": 7776041
-    },
-    "XLI": {
-      "name": "State Street Industrial Select Sector SPDR ETF",
-      "lev": false,
-      "category": "sector-thematic",
-      "category_label": "Sector/thematic",
-      "cagr": 12.21,
-      "stddev": 20.23,
-      "yield": 1.13,
-      "ret22": -4.79,
-      "prices": [
-        [
-          "2016-11-30",
-          52.69
-        ],
-        [
-          "2016-12-31",
-          52.85
-        ],
-        [
-          "2017-01-31",
-          53.84
-        ],
-        [
-          "2017-02-28",
-          55.94
-        ],
-        [
-          "2017-03-31",
-          55.52
-        ],
-        [
-          "2017-04-30",
-          56.61
-        ],
-        [
-          "2017-05-31",
-          57.61
-        ],
-        [
-          "2017-06-30",
-          58.39
-        ],
-        [
-          "2017-07-31",
-          58.56
-        ],
-        [
-          "2017-08-31",
-          58.69
-        ],
-        [
-          "2017-09-30",
-          61.15
-        ],
-        [
-          "2017-10-31",
-          61.61
-        ],
-        [
-          "2017-11-30",
-          64.17
-        ],
-        [
-          "2017-12-31",
-          65.53
-        ],
-        [
-          "2018-01-31",
-          69.04
-        ],
-        [
-          "2018-02-28",
-          66.37
-        ],
-        [
-          "2018-03-31",
-          64.59
-        ],
-        [
-          "2018-04-30",
-          62.79
-        ],
-        [
-          "2018-05-31",
-          64.72
-        ],
-        [
-          "2018-06-30",
-          62.53
-        ],
-        [
-          "2018-07-31",
-          67.14
-        ],
-        [
-          "2018-08-31",
-          67.3
-        ],
-        [
-          "2018-09-30",
-          68.77
-        ],
-        [
-          "2018-10-31",
-          61.29
-        ],
-        [
-          "2018-11-30",
-          63.63
-        ],
-        [
-          "2018-12-31",
-          56.85
-        ],
-        [
-          "2019-01-31",
-          63.34
-        ],
-        [
-          "2019-02-28",
-          67.37
-        ],
-        [
-          "2019-03-31",
-          66.6
-        ],
-        [
-          "2019-04-30",
-          69.24
-        ],
-        [
-          "2019-05-31",
-          63.95
-        ],
-        [
-          "2019-06-30",
-          69.02
-        ],
-        [
-          "2019-07-31",
-          69.38
-        ],
-        [
-          "2019-08-31",
-          67.54
-        ],
-        [
-          "2019-09-30",
-          69.57
-        ],
-        [
-          "2019-10-31",
-          70.36
-        ],
-        [
-          "2019-11-30",
-          73.53
-        ],
-        [
-          "2019-12-31",
-          73.38
-        ],
-        [
-          "2020-01-31",
-          73.05
-        ],
-        [
-          "2020-02-29",
-          65.82
-        ],
-        [
-          "2020-03-31",
-          53.56
-        ],
-        [
-          "2020-04-30",
-          58.28
-        ],
-        [
-          "2020-05-31",
-          61.42
-        ],
-        [
-          "2020-06-30",
-          62.63
-        ],
-        [
-          "2020-07-31",
-          65.4
-        ],
-        [
-          "2020-08-31",
-          70.94
-        ],
-        [
-          "2020-09-30",
-          70.46
-        ],
-        [
-          "2020-10-31",
-          69.44
-        ],
-        [
-          "2020-11-30",
-          80.57
-        ],
-        [
-          "2020-12-31",
-          81.38
-        ],
-        [
-          "2021-01-31",
-          77.91
-        ],
-        [
-          "2021-02-28",
-          83.27
-        ],
-        [
-          "2021-03-31",
-          90.76
-        ],
-        [
-          "2021-04-30",
-          93.96
-        ],
-        [
-          "2021-05-31",
-          96.91
-        ],
-        [
-          "2021-06-30",
-          94.7
-        ],
-        [
-          "2021-07-31",
-          95.58
-        ],
-        [
-          "2021-08-31",
-          96.65
-        ],
-        [
-          "2021-09-30",
-          90.77
-        ],
-        [
-          "2021-10-31",
-          96.94
-        ],
-        [
-          "2021-11-30",
-          93.49
-        ],
-        [
-          "2021-12-31",
-          98.54
-        ],
-        [
-          "2022-01-31",
-          93.82
-        ],
-        [
-          "2022-02-28",
-          93.02
-        ],
-        [
-          "2022-03-31",
-          96.22
-        ],
-        [
-          "2022-04-30",
-          88.89
-        ],
-        [
-          "2022-05-31",
-          88.48
-        ],
-        [
-          "2022-06-30",
-          81.97
-        ],
-        [
-          "2022-07-31",
-          89.75
-        ],
-        [
-          "2022-08-31",
-          87.21
-        ],
-        [
-          "2022-09-30",
-          78.11
-        ],
-        [
-          "2022-10-31",
-          88.97
-        ],
-        [
-          "2022-11-30",
-          95.92
-        ],
-        [
-          "2022-12-31",
-          93.05
-        ],
-        [
-          "2023-01-31",
-          96.5
-        ],
-        [
-          "2023-02-28",
-          95.66
-        ],
-        [
-          "2023-03-31",
-          96.26
-        ],
-        [
-          "2023-04-30",
-          95.13
-        ],
-        [
-          "2023-05-31",
-          92.14
-        ],
-        [
-          "2023-06-30",
-          102.51
-        ],
-        [
-          "2023-07-31",
-          105.47
-        ],
-        [
-          "2023-08-31",
-          103.38
-        ],
-        [
-          "2023-09-30",
-          97.23
-        ],
-        [
-          "2023-10-31",
-          94.33
-        ],
-        [
-          "2023-11-30",
-          102.66
-        ],
-        [
-          "2023-12-31",
-          109.92
-        ],
-        [
-          "2024-01-31",
-          108.86
-        ],
-        [
-          "2024-02-29",
-          116.68
-        ],
-        [
-          "2024-03-31",
-          121.84
-        ],
-        [
-          "2024-04-30",
-          117.54
-        ],
-        [
-          "2024-05-31",
-          119.47
-        ],
-        [
-          "2024-06-30",
-          118.29
-        ],
-        [
-          "2024-07-31",
-          124.1
-        ],
-        [
-          "2024-08-31",
-          127.59
-        ],
-        [
-          "2024-09-30",
-          131.88
-        ],
-        [
-          "2024-10-31",
-          130.32
-        ],
-        [
-          "2024-11-30",
-          140.21
-        ],
-        [
-          "2024-12-31",
-          128.95
-        ],
-        [
-          "2025-01-31",
-          135.39
-        ],
-        [
-          "2025-02-28",
-          133.42
-        ],
-        [
-          "2025-03-31",
-          128.66
-        ],
-        [
-          "2025-04-30",
-          128.81
-        ],
-        [
-          "2025-05-31",
-          140.2
-        ],
-        [
-          "2025-06-30",
-          145.25
-        ],
-        [
-          "2025-07-31",
-          149.67
-        ],
-        [
-          "2025-08-31",
-          149.67
-        ],
-        [
-          "2025-09-30",
-          152.49
-        ],
-        [
-          "2025-10-31",
-          153.31
-        ],
-        [
-          "2025-11-30",
-          151.95
-        ],
-        [
-          "2025-12-31",
-          153.89
-        ],
-        [
-          "2026-01-31",
-          164.13
-        ],
-        [
-          "2026-02-28",
-          175.74
-        ],
-        [
-          "2026-03-31",
-          160.9
-        ],
-        [
-          "2026-04-30",
-          173.68
-        ],
-        [
-          "2026-05-31",
-          172.24
-        ],
-        [
-          "2026-06-30",
-          184.73
-        ],
-        [
-          "2026-07-31",
-          179.36
-        ],
-        [
-          "2026-08-31",
-          174.66
-        ],
-        [
-          "2026-09-30",
-          166.98
-        ],
-        [
-          "2026-10-31",
-          167.4
-        ],
-        [
-          "2026-11-30",
-          166.78
-        ]
-      ],
-      "description": "Under normal market conditions, the fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Industrial companies by the Global Industry Classification Standard, including securities of companies from the following industries: aerospace and defense; industrial conglomerates;...",
-      "inception": "1998-12-16",
-      "expense_ratio": null,
-      "avg_volume": 8255773
+      "avg_volume": 2519146
     },
     "XLV": {
       "name": "State Street Health Care Select Sector SPDR ETF",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 12.13,
-      "stddev": 16.81,
-      "yield": 1.4,
+      "cagr": 12.41,
+      "stddev": 16.83,
+      "yield": 1.38,
       "ret22": -1.06,
       "prices": [
-        [
-          "2016-11-30",
-          58.16
-        ],
         [
           "2016-12-31",
           58.57
@@ -14493,28 +13489,28 @@
         ],
         [
           "2026-11-30",
-          182.77
+          183.3
+        ],
+        [
+          "2026-12-31",
+          184.98
         ]
       ],
       "description": "In seeking to track the performance of the index, the fund employs a replication strategy. It generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies from the following industries: pharmaceuticals; health care equipment & supplies; health care providers & services; biotechnology; life sciences tools &...",
       "inception": "1998-12-16",
       "expense_ratio": null,
-      "avg_volume": 9951665
+      "avg_volume": 10350526
     },
     "VHT": {
       "name": "Vanguard Health Care Index Fund ETF Shares",
       "lev": false,
       "category": "sector-thematic",
       "category_label": "Sector/thematic",
-      "cagr": 11.99,
-      "stddev": 17.14,
-      "yield": 1.36,
+      "cagr": 12.26,
+      "stddev": 17.15,
+      "yield": 1.34,
       "ret22": -4.99,
       "prices": [
-        [
-          "2016-11-30",
-          109.27
-        ],
         [
           "2016-12-31",
           109.82
@@ -14993,28 +13989,1028 @@
         ],
         [
           "2026-11-30",
-          339.14
+          340.27
+        ],
+        [
+          "2026-12-31",
+          343.37
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the index, an index made up of stocks of large, mid-size, and small U.S. companies within the health care sector, as classified under the GICS. The Advisor attempts to replicate the target index by seeking to invest all, or substantially all, of its assets in the stocks that make up the index, in order to...",
       "inception": "2004-01-26",
       "expense_ratio": null,
-      "avg_volume": 249858
+      "avg_volume": 251700
+    },
+    "XLY": {
+      "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
+      "lev": false,
+      "category": "sector-thematic",
+      "category_label": "Sector/thematic",
+      "cagr": 11.97,
+      "stddev": 22.43,
+      "yield": 0.79,
+      "ret22": -38.05,
+      "prices": [
+        [
+          "2016-12-31",
+          36.96
+        ],
+        [
+          "2017-01-31",
+          38.51
+        ],
+        [
+          "2017-02-28",
+          39.21
+        ],
+        [
+          "2017-03-31",
+          40.05
+        ],
+        [
+          "2017-04-30",
+          41.01
+        ],
+        [
+          "2017-05-31",
+          41.46
+        ],
+        [
+          "2017-06-30",
+          40.94
+        ],
+        [
+          "2017-07-31",
+          41.73
+        ],
+        [
+          "2017-08-31",
+          40.95
+        ],
+        [
+          "2017-09-30",
+          41.29
+        ],
+        [
+          "2017-10-31",
+          42.17
+        ],
+        [
+          "2017-11-30",
+          44.3
+        ],
+        [
+          "2017-12-31",
+          45.39
+        ],
+        [
+          "2018-01-31",
+          49.59
+        ],
+        [
+          "2018-02-28",
+          47.87
+        ],
+        [
+          "2018-03-31",
+          46.72
+        ],
+        [
+          "2018-04-30",
+          47.84
+        ],
+        [
+          "2018-05-31",
+          48.79
+        ],
+        [
+          "2018-06-30",
+          50.55
+        ],
+        [
+          "2018-07-31",
+          51.46
+        ],
+        [
+          "2018-08-31",
+          54.09
+        ],
+        [
+          "2018-09-30",
+          54.38
+        ],
+        [
+          "2018-10-31",
+          48.88
+        ],
+        [
+          "2018-11-30",
+          50.1
+        ],
+        [
+          "2018-12-31",
+          46.11
+        ],
+        [
+          "2019-01-31",
+          50.66
+        ],
+        [
+          "2019-02-28",
+          51.33
+        ],
+        [
+          "2019-03-31",
+          53.2
+        ],
+        [
+          "2019-04-30",
+          56.11
+        ],
+        [
+          "2019-05-31",
+          51.84
+        ],
+        [
+          "2019-06-30",
+          55.89
+        ],
+        [
+          "2019-07-31",
+          56.61
+        ],
+        [
+          "2019-08-31",
+          56.07
+        ],
+        [
+          "2019-09-30",
+          56.79
+        ],
+        [
+          "2019-10-31",
+          56.86
+        ],
+        [
+          "2019-11-30",
+          57.61
+        ],
+        [
+          "2019-12-31",
+          59.2
+        ],
+        [
+          "2020-01-31",
+          59.15
+        ],
+        [
+          "2020-02-29",
+          54.67
+        ],
+        [
+          "2020-03-31",
+          46.52
+        ],
+        [
+          "2020-04-30",
+          55.3
+        ],
+        [
+          "2020-05-31",
+          58.9
+        ],
+        [
+          "2020-06-30",
+          60.71
+        ],
+        [
+          "2020-07-31",
+          65.13
+        ],
+        [
+          "2020-08-31",
+          71.35
+        ],
+        [
+          "2020-09-30",
+          70.02
+        ],
+        [
+          "2020-10-31",
+          68.11
+        ],
+        [
+          "2020-11-30",
+          74.92
+        ],
+        [
+          "2020-12-31",
+          76.74
+        ],
+        [
+          "2021-01-31",
+          77.33
+        ],
+        [
+          "2021-02-28",
+          76.92
+        ],
+        [
+          "2021-03-31",
+          80.35
+        ],
+        [
+          "2021-04-30",
+          85.54
+        ],
+        [
+          "2021-05-31",
+          82.63
+        ],
+        [
+          "2021-06-30",
+          85.49
+        ],
+        [
+          "2021-07-31",
+          86.39
+        ],
+        [
+          "2021-08-31",
+          87.93
+        ],
+        [
+          "2021-09-30",
+          86.04
+        ],
+        [
+          "2021-10-31",
+          96.45
+        ],
+        [
+          "2021-11-30",
+          98.03
+        ],
+        [
+          "2021-12-31",
+          98.17
+        ],
+        [
+          "2022-01-31",
+          88.81
+        ],
+        [
+          "2022-02-28",
+          85.2
+        ],
+        [
+          "2022-03-31",
+          88.98
+        ],
+        [
+          "2022-04-30",
+          78.34
+        ],
+        [
+          "2022-05-31",
+          74.33
+        ],
+        [
+          "2022-06-30",
+          66.27
+        ],
+        [
+          "2022-07-31",
+          78.49
+        ],
+        [
+          "2022-08-31",
+          74.97
+        ],
+        [
+          "2022-09-30",
+          68.81
+        ],
+        [
+          "2022-10-31",
+          69.58
+        ],
+        [
+          "2022-11-30",
+          70.61
+        ],
+        [
+          "2022-12-31",
+          62.56
+        ],
+        [
+          "2023-01-31",
+          72.03
+        ],
+        [
+          "2023-02-28",
+          70.5
+        ],
+        [
+          "2023-03-31",
+          72.66
+        ],
+        [
+          "2023-04-30",
+          71.84
+        ],
+        [
+          "2023-05-31",
+          73.66
+        ],
+        [
+          "2023-06-30",
+          82.67
+        ],
+        [
+          "2023-07-31",
+          84.58
+        ],
+        [
+          "2023-08-31",
+          83.11
+        ],
+        [
+          "2023-09-30",
+          78.51
+        ],
+        [
+          "2023-10-31",
+          74.18
+        ],
+        [
+          "2023-11-30",
+          82.32
+        ],
+        [
+          "2023-12-31",
+          87.36
+        ],
+        [
+          "2024-01-31",
+          83.51
+        ],
+        [
+          "2024-02-29",
+          90.1
+        ],
+        [
+          "2024-03-31",
+          90.04
+        ],
+        [
+          "2024-04-30",
+          85.99
+        ],
+        [
+          "2024-05-31",
+          86.16
+        ],
+        [
+          "2024-06-30",
+          89.5
+        ],
+        [
+          "2024-07-31",
+          92.0
+        ],
+        [
+          "2024-08-31",
+          91.82
+        ],
+        [
+          "2024-09-30",
+          98.53
+        ],
+        [
+          "2024-10-31",
+          96.81
+        ],
+        [
+          "2024-11-30",
+          109.31
+        ],
+        [
+          "2024-12-31",
+          110.53
+        ],
+        [
+          "2025-01-31",
+          114.38
+        ],
+        [
+          "2025-02-28",
+          106.39
+        ],
+        [
+          "2025-03-31",
+          97.55
+        ],
+        [
+          "2025-04-30",
+          97.45
+        ],
+        [
+          "2025-05-31",
+          105.62
+        ],
+        [
+          "2025-06-30",
+          107.59
+        ],
+        [
+          "2025-07-31",
+          109.62
+        ],
+        [
+          "2025-08-31",
+          114.72
+        ],
+        [
+          "2025-09-30",
+          118.84
+        ],
+        [
+          "2025-10-31",
+          118.99
+        ],
+        [
+          "2025-11-30",
+          117.27
+        ],
+        [
+          "2025-12-31",
+          118.67
+        ],
+        [
+          "2026-01-31",
+          120.42
+        ],
+        [
+          "2026-02-28",
+          116.14
+        ],
+        [
+          "2026-03-31",
+          108.52
+        ],
+        [
+          "2026-04-30",
+          117.86
+        ],
+        [
+          "2026-05-31",
+          120.36
+        ],
+        [
+          "2026-06-30",
+          117.02
+        ],
+        [
+          "2026-07-31",
+          115.83
+        ],
+        [
+          "2026-08-31",
+          116.33
+        ],
+        [
+          "2026-09-30",
+          108.84
+        ],
+        [
+          "2026-10-31",
+          115.38
+        ],
+        [
+          "2026-11-30",
+          120.29
+        ],
+        [
+          "2026-12-31",
+          117.6
+        ]
+      ],
+      "description": "The Advisor employs a replication strategy. The fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Consumer Discretionary companies by the Global Industry Classification Standard (GICS\u00ae). It is non-diversified.",
+      "inception": "1998-12-16",
+      "expense_ratio": null,
+      "avg_volume": 7973322
+    },
+    "XLI": {
+      "name": "State Street Industrial Select Sector SPDR ETF",
+      "lev": false,
+      "category": "sector-thematic",
+      "category_label": "Sector/thematic",
+      "cagr": 11.95,
+      "stddev": 20.25,
+      "yield": 1.13,
+      "ret22": -4.79,
+      "prices": [
+        [
+          "2016-12-31",
+          52.85
+        ],
+        [
+          "2017-01-31",
+          53.84
+        ],
+        [
+          "2017-02-28",
+          55.94
+        ],
+        [
+          "2017-03-31",
+          55.52
+        ],
+        [
+          "2017-04-30",
+          56.61
+        ],
+        [
+          "2017-05-31",
+          57.61
+        ],
+        [
+          "2017-06-30",
+          58.39
+        ],
+        [
+          "2017-07-31",
+          58.56
+        ],
+        [
+          "2017-08-31",
+          58.69
+        ],
+        [
+          "2017-09-30",
+          61.15
+        ],
+        [
+          "2017-10-31",
+          61.61
+        ],
+        [
+          "2017-11-30",
+          64.17
+        ],
+        [
+          "2017-12-31",
+          65.53
+        ],
+        [
+          "2018-01-31",
+          69.04
+        ],
+        [
+          "2018-02-28",
+          66.37
+        ],
+        [
+          "2018-03-31",
+          64.59
+        ],
+        [
+          "2018-04-30",
+          62.79
+        ],
+        [
+          "2018-05-31",
+          64.72
+        ],
+        [
+          "2018-06-30",
+          62.53
+        ],
+        [
+          "2018-07-31",
+          67.14
+        ],
+        [
+          "2018-08-31",
+          67.3
+        ],
+        [
+          "2018-09-30",
+          68.77
+        ],
+        [
+          "2018-10-31",
+          61.29
+        ],
+        [
+          "2018-11-30",
+          63.63
+        ],
+        [
+          "2018-12-31",
+          56.84
+        ],
+        [
+          "2019-01-31",
+          63.34
+        ],
+        [
+          "2019-02-28",
+          67.37
+        ],
+        [
+          "2019-03-31",
+          66.6
+        ],
+        [
+          "2019-04-30",
+          69.24
+        ],
+        [
+          "2019-05-31",
+          63.95
+        ],
+        [
+          "2019-06-30",
+          69.02
+        ],
+        [
+          "2019-07-31",
+          69.38
+        ],
+        [
+          "2019-08-31",
+          67.54
+        ],
+        [
+          "2019-09-30",
+          69.57
+        ],
+        [
+          "2019-10-31",
+          70.36
+        ],
+        [
+          "2019-11-30",
+          73.53
+        ],
+        [
+          "2019-12-31",
+          73.38
+        ],
+        [
+          "2020-01-31",
+          73.05
+        ],
+        [
+          "2020-02-29",
+          65.82
+        ],
+        [
+          "2020-03-31",
+          53.56
+        ],
+        [
+          "2020-04-30",
+          58.28
+        ],
+        [
+          "2020-05-31",
+          61.42
+        ],
+        [
+          "2020-06-30",
+          62.63
+        ],
+        [
+          "2020-07-31",
+          65.4
+        ],
+        [
+          "2020-08-31",
+          70.94
+        ],
+        [
+          "2020-09-30",
+          70.46
+        ],
+        [
+          "2020-10-31",
+          69.44
+        ],
+        [
+          "2020-11-30",
+          80.57
+        ],
+        [
+          "2020-12-31",
+          81.38
+        ],
+        [
+          "2021-01-31",
+          77.91
+        ],
+        [
+          "2021-02-28",
+          83.27
+        ],
+        [
+          "2021-03-31",
+          90.76
+        ],
+        [
+          "2021-04-30",
+          93.96
+        ],
+        [
+          "2021-05-31",
+          96.91
+        ],
+        [
+          "2021-06-30",
+          94.7
+        ],
+        [
+          "2021-07-31",
+          95.58
+        ],
+        [
+          "2021-08-31",
+          96.65
+        ],
+        [
+          "2021-09-30",
+          90.77
+        ],
+        [
+          "2021-10-31",
+          96.94
+        ],
+        [
+          "2021-11-30",
+          93.49
+        ],
+        [
+          "2021-12-31",
+          98.54
+        ],
+        [
+          "2022-01-31",
+          93.82
+        ],
+        [
+          "2022-02-28",
+          93.02
+        ],
+        [
+          "2022-03-31",
+          96.22
+        ],
+        [
+          "2022-04-30",
+          88.89
+        ],
+        [
+          "2022-05-31",
+          88.48
+        ],
+        [
+          "2022-06-30",
+          81.97
+        ],
+        [
+          "2022-07-31",
+          89.75
+        ],
+        [
+          "2022-08-31",
+          87.21
+        ],
+        [
+          "2022-09-30",
+          78.11
+        ],
+        [
+          "2022-10-31",
+          88.97
+        ],
+        [
+          "2022-11-30",
+          95.92
+        ],
+        [
+          "2022-12-31",
+          93.05
+        ],
+        [
+          "2023-01-31",
+          96.5
+        ],
+        [
+          "2023-02-28",
+          95.66
+        ],
+        [
+          "2023-03-31",
+          96.26
+        ],
+        [
+          "2023-04-30",
+          95.13
+        ],
+        [
+          "2023-05-31",
+          92.14
+        ],
+        [
+          "2023-06-30",
+          102.51
+        ],
+        [
+          "2023-07-31",
+          105.47
+        ],
+        [
+          "2023-08-31",
+          103.38
+        ],
+        [
+          "2023-09-30",
+          97.23
+        ],
+        [
+          "2023-10-31",
+          94.33
+        ],
+        [
+          "2023-11-30",
+          102.66
+        ],
+        [
+          "2023-12-31",
+          109.92
+        ],
+        [
+          "2024-01-31",
+          108.86
+        ],
+        [
+          "2024-02-29",
+          116.68
+        ],
+        [
+          "2024-03-31",
+          121.84
+        ],
+        [
+          "2024-04-30",
+          117.54
+        ],
+        [
+          "2024-05-31",
+          119.47
+        ],
+        [
+          "2024-06-30",
+          118.29
+        ],
+        [
+          "2024-07-31",
+          124.1
+        ],
+        [
+          "2024-08-31",
+          127.59
+        ],
+        [
+          "2024-09-30",
+          131.88
+        ],
+        [
+          "2024-10-31",
+          130.32
+        ],
+        [
+          "2024-11-30",
+          140.21
+        ],
+        [
+          "2024-12-31",
+          128.95
+        ],
+        [
+          "2025-01-31",
+          135.39
+        ],
+        [
+          "2025-02-28",
+          133.42
+        ],
+        [
+          "2025-03-31",
+          128.66
+        ],
+        [
+          "2025-04-30",
+          128.81
+        ],
+        [
+          "2025-05-31",
+          140.2
+        ],
+        [
+          "2025-06-30",
+          145.25
+        ],
+        [
+          "2025-07-31",
+          149.67
+        ],
+        [
+          "2025-08-31",
+          149.67
+        ],
+        [
+          "2025-09-30",
+          152.49
+        ],
+        [
+          "2025-10-31",
+          153.31
+        ],
+        [
+          "2025-11-30",
+          151.95
+        ],
+        [
+          "2025-12-31",
+          153.89
+        ],
+        [
+          "2026-01-31",
+          164.13
+        ],
+        [
+          "2026-02-28",
+          175.74
+        ],
+        [
+          "2026-03-31",
+          160.9
+        ],
+        [
+          "2026-04-30",
+          173.68
+        ],
+        [
+          "2026-05-31",
+          172.24
+        ],
+        [
+          "2026-06-30",
+          184.73
+        ],
+        [
+          "2026-07-31",
+          179.36
+        ],
+        [
+          "2026-08-31",
+          174.66
+        ],
+        [
+          "2026-09-30",
+          166.98
+        ],
+        [
+          "2026-10-31",
+          167.4
+        ],
+        [
+          "2026-11-30",
+          166.95
+        ],
+        [
+          "2026-12-31",
+          167.12
+        ]
+      ],
+      "description": "Under normal market conditions, the fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Industrial companies by the Global Industry Classification Standard, including securities of companies from the following industries: aerospace and defense; industrial conglomerates;...",
+      "inception": "1998-12-16",
+      "expense_ratio": null,
+      "avg_volume": 8227111
     },
     "HYG": {
       "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 4.3,
-      "stddev": 8.14,
-      "yield": 6.11,
+      "cagr": 4.08,
+      "stddev": 8.13,
+      "yield": 5.67,
       "ret22": -10.94,
       "prices": [
-        [
-          "2016-11-30",
-          50.36
-        ],
         [
           "2016-12-31",
           51.29
@@ -15493,28 +15489,28 @@
         ],
         [
           "2026-11-30",
-          76.74
+          76.62
+        ],
+        [
+          "2026-12-31",
+          76.19
         ]
       ],
       "description": "The underlying index is a rules-based index consisting of U.S. dollar-denominated, high yield corporate bonds for sale in the U.S. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the...",
       "inception": "2007-04-04",
       "expense_ratio": null,
-      "avg_volume": 50475693
+      "avg_volume": 50722817
     },
     "JNK": {
       "name": "State Street SPDR Bloomberg High Yield Bond ETF",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 4.3,
-      "stddev": 8.15,
-      "yield": 6.89,
+      "cagr": 4.06,
+      "stddev": 8.14,
+      "yield": 6.37,
       "ret22": -12.14,
       "prices": [
-        [
-          "2016-11-30",
-          60.42
-        ],
         [
           "2016-12-31",
           61.57
@@ -15993,528 +15989,28 @@
         ],
         [
           "2026-11-30",
-          92.06
+          91.94
+        ],
+        [
+          "2026-12-31",
+          91.35
         ]
       ],
       "description": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of publicly issued U.S. dollar denominated high yield corporate bonds with above-average liquidity. -null-.",
       "inception": "2007-11-28",
       "expense_ratio": null,
-      "avg_volume": 4024365
-    },
-    "EMB": {
-      "name": "iShares J.P. Morgan USD Emerging Markets Bond ETF",
-      "lev": false,
-      "category": "bond",
-      "category_label": "Bond ETFs",
-      "cagr": 3.01,
-      "stddev": 9.86,
-      "yield": 5.41,
-      "ret22": -17.81,
-      "prices": [
-        [
-          "2016-11-30",
-          67.64
-        ],
-        [
-          "2016-12-31",
-          68.65
-        ],
-        [
-          "2017-01-31",
-          69.84
-        ],
-        [
-          "2017-02-28",
-          71.01
-        ],
-        [
-          "2017-03-31",
-          71.37
-        ],
-        [
-          "2017-04-30",
-          72.59
-        ],
-        [
-          "2017-05-31",
-          73.15
-        ],
-        [
-          "2017-06-30",
-          72.62
-        ],
-        [
-          "2017-07-31",
-          73.48
-        ],
-        [
-          "2017-08-31",
-          74.94
-        ],
-        [
-          "2017-09-30",
-          74.8
-        ],
-        [
-          "2017-10-31",
-          74.98
-        ],
-        [
-          "2017-11-30",
-          74.78
-        ],
-        [
-          "2017-12-31",
-          75.71
-        ],
-        [
-          "2018-01-31",
-          75.23
-        ],
-        [
-          "2018-02-28",
-          73.58
-        ],
-        [
-          "2018-03-31",
-          73.99
-        ],
-        [
-          "2018-04-30",
-          72.47
-        ],
-        [
-          "2018-05-31",
-          71.89
-        ],
-        [
-          "2018-06-30",
-          70.81
-        ],
-        [
-          "2018-07-31",
-          72.64
-        ],
-        [
-          "2018-08-31",
-          70.95
-        ],
-        [
-          "2018-09-30",
-          72.39
-        ],
-        [
-          "2018-10-31",
-          70.57
-        ],
-        [
-          "2018-11-30",
-          70.23
-        ],
-        [
-          "2018-12-31",
-          71.57
-        ],
-        [
-          "2019-01-31",
-          74.99
-        ],
-        [
-          "2019-02-28",
-          75.29
-        ],
-        [
-          "2019-03-31",
-          76.42
-        ],
-        [
-          "2019-04-30",
-          76.56
-        ],
-        [
-          "2019-05-31",
-          76.93
-        ],
-        [
-          "2019-06-30",
-          79.65
-        ],
-        [
-          "2019-07-31",
-          80.23
-        ],
-        [
-          "2019-08-31",
-          81.48
-        ],
-        [
-          "2019-09-30",
-          80.58
-        ],
-        [
-          "2019-10-31",
-          81.05
-        ],
-        [
-          "2019-11-30",
-          80.28
-        ],
-        [
-          "2019-12-31",
-          82.64
-        ],
-        [
-          "2020-01-31",
-          83.67
-        ],
-        [
-          "2020-02-29",
-          82.62
-        ],
-        [
-          "2020-03-31",
-          70.25
-        ],
-        [
-          "2020-04-30",
-          73.34
-        ],
-        [
-          "2020-05-31",
-          77.93
-        ],
-        [
-          "2020-06-30",
-          80.25
-        ],
-        [
-          "2020-07-31",
-          83.35
-        ],
-        [
-          "2020-08-31",
-          83.95
-        ],
-        [
-          "2020-09-30",
-          82.21
-        ],
-        [
-          "2020-10-31",
-          81.83
-        ],
-        [
-          "2020-11-30",
-          85.29
-        ],
-        [
-          "2020-12-31",
-          87.12
-        ],
-        [
-          "2021-01-31",
-          85.58
-        ],
-        [
-          "2021-02-28",
-          82.97
-        ],
-        [
-          "2021-03-31",
-          82.36
-        ],
-        [
-          "2021-04-30",
-          84.34
-        ],
-        [
-          "2021-05-31",
-          85.16
-        ],
-        [
-          "2021-06-30",
-          85.89
-        ],
-        [
-          "2021-07-31",
-          86.37
-        ],
-        [
-          "2021-08-31",
-          87.14
-        ],
-        [
-          "2021-09-30",
-          84.84
-        ],
-        [
-          "2021-10-31",
-          84.98
-        ],
-        [
-          "2021-11-30",
-          83.38
-        ],
-        [
-          "2021-12-31",
-          85.18
-        ],
-        [
-          "2022-01-31",
-          82.31
-        ],
-        [
-          "2022-02-28",
-          77.76
-        ],
-        [
-          "2022-03-31",
-          76.9
-        ],
-        [
-          "2022-04-30",
-          71.77
-        ],
-        [
-          "2022-05-31",
-          72.35
-        ],
-        [
-          "2022-06-30",
-          67.9
-        ],
-        [
-          "2022-07-31",
-          70.35
-        ],
-        [
-          "2022-08-31",
-          68.44
-        ],
-        [
-          "2022-09-30",
-          63.94
-        ],
-        [
-          "2022-10-31",
-          63.84
-        ],
-        [
-          "2022-11-30",
-          70.27
-        ],
-        [
-          "2022-12-31",
-          69.32
-        ],
-        [
-          "2023-01-31",
-          72.04
-        ],
-        [
-          "2023-02-28",
-          70.1
-        ],
-        [
-          "2023-03-31",
-          71.27
-        ],
-        [
-          "2023-04-30",
-          71.46
-        ],
-        [
-          "2023-05-31",
-          70.61
-        ],
-        [
-          "2023-06-30",
-          72.38
-        ],
-        [
-          "2023-07-31",
-          73.63
-        ],
-        [
-          "2023-08-31",
-          72.27
-        ],
-        [
-          "2023-09-30",
-          69.86
-        ],
-        [
-          "2023-10-31",
-          69.03
-        ],
-        [
-          "2023-11-30",
-          73.34
-        ],
-        [
-          "2023-12-31",
-          76.68
-        ],
-        [
-          "2024-01-31",
-          75.75
-        ],
-        [
-          "2024-02-29",
-          76.34
-        ],
-        [
-          "2024-03-31",
-          77.86
-        ],
-        [
-          "2024-04-30",
-          75.99
-        ],
-        [
-          "2024-05-31",
-          77.97
-        ],
-        [
-          "2024-06-30",
-          77.78
-        ],
-        [
-          "2024-07-31",
-          79.86
-        ],
-        [
-          "2024-08-31",
-          81.67
-        ],
-        [
-          "2024-09-30",
-          83.31
-        ],
-        [
-          "2024-10-31",
-          81.28
-        ],
-        [
-          "2024-11-30",
-          82.76
-        ],
-        [
-          "2024-12-31",
-          80.92
-        ],
-        [
-          "2025-01-31",
-          82.29
-        ],
-        [
-          "2025-02-28",
-          84.05
-        ],
-        [
-          "2025-03-31",
-          83.08
-        ],
-        [
-          "2025-04-30",
-          82.87
-        ],
-        [
-          "2025-05-31",
-          83.83
-        ],
-        [
-          "2025-06-30",
-          86.09
-        ],
-        [
-          "2025-07-31",
-          86.67
-        ],
-        [
-          "2025-08-31",
-          88.23
-        ],
-        [
-          "2025-09-30",
-          89.62
-        ],
-        [
-          "2025-10-31",
-          91.39
-        ],
-        [
-          "2025-11-30",
-          91.84
-        ],
-        [
-          "2025-12-31",
-          92.13
-        ],
-        [
-          "2026-01-31",
-          92.42
-        ],
-        [
-          "2026-02-28",
-          93.92
-        ],
-        [
-          "2026-03-31",
-          90.65
-        ],
-        [
-          "2026-04-30",
-          92.9
-        ],
-        [
-          "2026-05-31",
-          93.91
-        ],
-        [
-          "2026-06-30",
-          94.32
-        ],
-        [
-          "2026-07-31",
-          92.97
-        ],
-        [
-          "2026-08-31",
-          93.48
-        ],
-        [
-          "2026-09-30",
-          90.0
-        ],
-        [
-          "2026-10-31",
-          91.65
-        ],
-        [
-          "2026-11-30",
-          91.0
-        ]
-      ],
-      "description": "The fund will invest at least 80% of its assets in the component securities of the underlying index and will invest at least 90% of its assets in fixed income securities of the types included in the underlying index. The index is a broad, diverse U.S. dollar-denominated emerging markets debt benchmark that tracks the total return of actively traded external debt instruments in emerging market...",
-      "inception": "2007-12-17",
-      "expense_ratio": null,
-      "avg_volume": 8172388
+      "avg_volume": 4074915
     },
     "VCIT": {
       "name": "Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 2.94,
-      "stddev": 6.3,
-      "yield": 5.04,
+      "cagr": 2.8,
+      "stddev": 6.31,
+      "yield": 4.67,
       "ret22": -13.43,
       "prices": [
-        [
-          "2016-11-30",
-          59.51
-        ],
         [
           "2016-12-31",
           59.86
@@ -16993,28 +16489,528 @@
         ],
         [
           "2026-11-30",
-          79.47
+          79.5
+        ],
+        [
+          "2026-12-31",
+          78.82
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the Bloomberg U.S. 5-10 Year Corporate Bond Index. This index includes U.S. dollar-denominated, investment-grade, fixed-rate, taxable securities issued by U.S. and non-U.S. industrial, utility, and financial companies, with maturities between 5 and 10 years. Under normal circumstances, at least 80% of the...",
       "inception": "2009-11-19",
       "expense_ratio": null,
-      "avg_volume": 11585644
+      "avg_volume": 11634020
+    },
+    "EMB": {
+      "name": "iShares J.P. Morgan USD Emerging Markets Bond ETF",
+      "lev": false,
+      "category": "bond",
+      "category_label": "Bond ETFs",
+      "cagr": 2.79,
+      "stddev": 9.86,
+      "yield": 5.06,
+      "ret22": -17.81,
+      "prices": [
+        [
+          "2016-12-31",
+          68.65
+        ],
+        [
+          "2017-01-31",
+          69.84
+        ],
+        [
+          "2017-02-28",
+          71.01
+        ],
+        [
+          "2017-03-31",
+          71.37
+        ],
+        [
+          "2017-04-30",
+          72.59
+        ],
+        [
+          "2017-05-31",
+          73.15
+        ],
+        [
+          "2017-06-30",
+          72.62
+        ],
+        [
+          "2017-07-31",
+          73.48
+        ],
+        [
+          "2017-08-31",
+          74.94
+        ],
+        [
+          "2017-09-30",
+          74.8
+        ],
+        [
+          "2017-10-31",
+          74.98
+        ],
+        [
+          "2017-11-30",
+          74.78
+        ],
+        [
+          "2017-12-31",
+          75.71
+        ],
+        [
+          "2018-01-31",
+          75.23
+        ],
+        [
+          "2018-02-28",
+          73.58
+        ],
+        [
+          "2018-03-31",
+          73.99
+        ],
+        [
+          "2018-04-30",
+          72.47
+        ],
+        [
+          "2018-05-31",
+          71.89
+        ],
+        [
+          "2018-06-30",
+          70.81
+        ],
+        [
+          "2018-07-31",
+          72.64
+        ],
+        [
+          "2018-08-31",
+          70.95
+        ],
+        [
+          "2018-09-30",
+          72.39
+        ],
+        [
+          "2018-10-31",
+          70.57
+        ],
+        [
+          "2018-11-30",
+          70.23
+        ],
+        [
+          "2018-12-31",
+          71.57
+        ],
+        [
+          "2019-01-31",
+          74.99
+        ],
+        [
+          "2019-02-28",
+          75.29
+        ],
+        [
+          "2019-03-31",
+          76.42
+        ],
+        [
+          "2019-04-30",
+          76.56
+        ],
+        [
+          "2019-05-31",
+          76.94
+        ],
+        [
+          "2019-06-30",
+          79.65
+        ],
+        [
+          "2019-07-31",
+          80.23
+        ],
+        [
+          "2019-08-31",
+          81.48
+        ],
+        [
+          "2019-09-30",
+          80.58
+        ],
+        [
+          "2019-10-31",
+          81.05
+        ],
+        [
+          "2019-11-30",
+          80.28
+        ],
+        [
+          "2019-12-31",
+          82.64
+        ],
+        [
+          "2020-01-31",
+          83.67
+        ],
+        [
+          "2020-02-29",
+          82.62
+        ],
+        [
+          "2020-03-31",
+          70.25
+        ],
+        [
+          "2020-04-30",
+          73.34
+        ],
+        [
+          "2020-05-31",
+          77.93
+        ],
+        [
+          "2020-06-30",
+          80.25
+        ],
+        [
+          "2020-07-31",
+          83.35
+        ],
+        [
+          "2020-08-31",
+          83.95
+        ],
+        [
+          "2020-09-30",
+          82.21
+        ],
+        [
+          "2020-10-31",
+          81.83
+        ],
+        [
+          "2020-11-30",
+          85.29
+        ],
+        [
+          "2020-12-31",
+          87.12
+        ],
+        [
+          "2021-01-31",
+          85.58
+        ],
+        [
+          "2021-02-28",
+          82.97
+        ],
+        [
+          "2021-03-31",
+          82.36
+        ],
+        [
+          "2021-04-30",
+          84.34
+        ],
+        [
+          "2021-05-31",
+          85.16
+        ],
+        [
+          "2021-06-30",
+          85.89
+        ],
+        [
+          "2021-07-31",
+          86.37
+        ],
+        [
+          "2021-08-31",
+          87.14
+        ],
+        [
+          "2021-09-30",
+          84.84
+        ],
+        [
+          "2021-10-31",
+          84.98
+        ],
+        [
+          "2021-11-30",
+          83.38
+        ],
+        [
+          "2021-12-31",
+          85.18
+        ],
+        [
+          "2022-01-31",
+          82.31
+        ],
+        [
+          "2022-02-28",
+          77.76
+        ],
+        [
+          "2022-03-31",
+          76.9
+        ],
+        [
+          "2022-04-30",
+          71.77
+        ],
+        [
+          "2022-05-31",
+          72.35
+        ],
+        [
+          "2022-06-30",
+          67.9
+        ],
+        [
+          "2022-07-31",
+          70.35
+        ],
+        [
+          "2022-08-31",
+          68.44
+        ],
+        [
+          "2022-09-30",
+          63.94
+        ],
+        [
+          "2022-10-31",
+          63.84
+        ],
+        [
+          "2022-11-30",
+          70.27
+        ],
+        [
+          "2022-12-31",
+          69.32
+        ],
+        [
+          "2023-01-31",
+          72.04
+        ],
+        [
+          "2023-02-28",
+          70.1
+        ],
+        [
+          "2023-03-31",
+          71.27
+        ],
+        [
+          "2023-04-30",
+          71.46
+        ],
+        [
+          "2023-05-31",
+          70.61
+        ],
+        [
+          "2023-06-30",
+          72.38
+        ],
+        [
+          "2023-07-31",
+          73.63
+        ],
+        [
+          "2023-08-31",
+          72.27
+        ],
+        [
+          "2023-09-30",
+          69.86
+        ],
+        [
+          "2023-10-31",
+          69.03
+        ],
+        [
+          "2023-11-30",
+          73.34
+        ],
+        [
+          "2023-12-31",
+          76.68
+        ],
+        [
+          "2024-01-31",
+          75.75
+        ],
+        [
+          "2024-02-29",
+          76.34
+        ],
+        [
+          "2024-03-31",
+          77.86
+        ],
+        [
+          "2024-04-30",
+          75.99
+        ],
+        [
+          "2024-05-31",
+          77.97
+        ],
+        [
+          "2024-06-30",
+          77.78
+        ],
+        [
+          "2024-07-31",
+          79.86
+        ],
+        [
+          "2024-08-31",
+          81.67
+        ],
+        [
+          "2024-09-30",
+          83.31
+        ],
+        [
+          "2024-10-31",
+          81.28
+        ],
+        [
+          "2024-11-30",
+          82.76
+        ],
+        [
+          "2024-12-31",
+          80.92
+        ],
+        [
+          "2025-01-31",
+          82.29
+        ],
+        [
+          "2025-02-28",
+          84.05
+        ],
+        [
+          "2025-03-31",
+          83.08
+        ],
+        [
+          "2025-04-30",
+          82.87
+        ],
+        [
+          "2025-05-31",
+          83.83
+        ],
+        [
+          "2025-06-30",
+          86.09
+        ],
+        [
+          "2025-07-31",
+          86.67
+        ],
+        [
+          "2025-08-31",
+          88.23
+        ],
+        [
+          "2025-09-30",
+          89.62
+        ],
+        [
+          "2025-10-31",
+          91.39
+        ],
+        [
+          "2025-11-30",
+          91.84
+        ],
+        [
+          "2025-12-31",
+          92.13
+        ],
+        [
+          "2026-01-31",
+          92.42
+        ],
+        [
+          "2026-02-28",
+          93.92
+        ],
+        [
+          "2026-03-31",
+          90.65
+        ],
+        [
+          "2026-04-30",
+          92.9
+        ],
+        [
+          "2026-05-31",
+          93.91
+        ],
+        [
+          "2026-06-30",
+          94.32
+        ],
+        [
+          "2026-07-31",
+          92.97
+        ],
+        [
+          "2026-08-31",
+          93.48
+        ],
+        [
+          "2026-09-30",
+          90.0
+        ],
+        [
+          "2026-10-31",
+          91.65
+        ],
+        [
+          "2026-11-30",
+          90.82
+        ],
+        [
+          "2026-12-31",
+          89.94
+        ]
+      ],
+      "description": "The fund will invest at least 80% of its assets in the component securities of the underlying index and will invest at least 90% of its assets in fixed income securities of the types included in the underlying index. The index is a broad, diverse U.S. dollar-denominated emerging markets debt benchmark that tracks the total return of actively traded external debt instruments in emerging market...",
+      "inception": "2007-12-17",
+      "expense_ratio": null,
+      "avg_volume": 8372373
     },
     "VCSH": {
       "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 2.76,
-      "stddev": 3.36,
-      "yield": 4.55,
+      "cagr": 2.7,
+      "stddev": 3.37,
+      "yield": 4.2,
       "ret22": -5.48,
       "prices": [
-        [
-          "2016-11-30",
-          59.15
-        ],
         [
           "2016-12-31",
           59.34
@@ -17493,28 +17489,28 @@
         ],
         [
           "2026-11-30",
-          77.67
+          77.65
+        ],
+        [
+          "2026-12-31",
+          77.27
         ]
       ],
       "description": "The fund manager employs an indexing investment approach designed to track the performance of the Bloomberg U.S. 1-5 Year Corporate Bond Index, which includes U.S. dollar-denominated, investment-grade, fixed-rate, taxable debt securities issued by U.S. and non-U.S. industrial, utility, and financial companies, all with maturities between 1 and 5 years. Under normal circumstances, it invests at...",
       "inception": "2009-11-19",
       "expense_ratio": null,
-      "avg_volume": 6168200
+      "avg_volume": 6181320
     },
     "SCHP": {
       "name": "Schwab U.S. TIPS ETF",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 2.52,
-      "stddev": 5.59,
-      "yield": 4.9,
+      "cagr": 2.37,
+      "stddev": 5.6,
+      "yield": 4.59,
       "ret22": -11.55,
       "prices": [
-        [
-          "2016-11-30",
-          19.83
-        ],
         [
           "2016-12-31",
           19.83
@@ -17993,28 +17989,28 @@
         ],
         [
           "2026-11-30",
-          25.44
+          25.45
+        ],
+        [
+          "2026-12-31",
+          25.15
         ]
       ],
       "description": "The fund will invest at least 90% of its net assets in securities included in the index. The index includes all publicly-issued U.S. Treasury Inflation-Protected Securities (TIPS) that have at least one year remaining to maturity, are rated investment grade and have $500 million or more of outstanding face value. The TIPS in the index must be denominated in U.S. dollars and must be fixed-rate...",
       "inception": "2010-08-05",
       "expense_ratio": null,
-      "avg_volume": 7148796
+      "avg_volume": 7413460
     },
     "LQD": {
       "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 2.45,
-      "stddev": 8.7,
-      "yield": 4.85,
+      "cagr": 2.3,
+      "stddev": 8.71,
+      "yield": 4.5,
       "ret22": -17.04,
       "prices": [
-        [
-          "2016-11-30",
-          81.66
-        ],
         [
           "2016-12-31",
           82.35
@@ -18493,28 +18489,28 @@
         ],
         [
           "2026-11-30",
-          104.01
+          103.97
+        ],
+        [
+          "2026-12-31",
+          103.06
         ]
       ],
       "description": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and it will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the fund track the underlying index. The underlying index is designed to provide a broad representation of the U.S. dollar-denominated...",
       "inception": "2002-07-22",
       "expense_ratio": null,
-      "avg_volume": 31820646
+      "avg_volume": 32104469
     },
     "TIP": {
       "name": "iShares TIPS Bond ETF",
       "lev": false,
       "category": "bond",
       "category_label": "Bond ETFs",
-      "cagr": 2.39,
-      "stddev": 5.73,
-      "yield": 4.27,
+      "cagr": 2.23,
+      "stddev": 5.74,
+      "yield": 4.01,
       "ret22": -11.76,
       "prices": [
-        [
-          "2016-11-30",
-          83.41
-        ],
         [
           "2016-12-31",
           83.38
@@ -18993,28 +18989,28 @@
         ],
         [
           "2026-11-30",
-          105.64
+          105.67
+        ],
+        [
+          "2026-12-31",
+          104.24
         ]
       ],
       "description": "The index tracks the performance of inflation-protected public obligations of the U.S. Treasury, commonly known as \u201cTIPS,\u201d that have a remaining maturity of more than one year. The fund will invest at least 80% of its assets in the component securities of the index, and it will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the index.",
       "inception": "2003-12-04",
       "expense_ratio": null,
-      "avg_volume": 2136320
+      "avg_volume": 2232925
     },
     "BNO": {
       "name": "United States Brent Oil Fund, LP",
       "lev": false,
       "category": "gold-commodity",
       "category_label": "Gold/commodity",
-      "cagr": 15.23,
-      "stddev": 37.26,
+      "cagr": 14.89,
+      "stddev": 37.28,
       "yield": 0.0,
       "ret22": 33.65,
       "prices": [
-        [
-          "2016-11-30",
-          14.44
-        ],
         [
           "2016-12-31",
           15.68
@@ -19493,28 +19489,28 @@
         ],
         [
           "2026-11-30",
-          59.6
+          59.41
+        ],
+        [
+          "2026-12-31",
+          59.37
         ]
       ],
       "description": "The Benchmark Futures Contract is the futures contract on Brent crude oil as traded on the Ice Futures Europe Exchange that is the near month contract to expire, except when the near month contract is within two weeks of expiration, in which case it will be measured by the futures contract that is the next month contract to expire.",
       "inception": "2010-06-02",
       "expense_ratio": null,
-      "avg_volume": 1845579
+      "avg_volume": 1798522
     },
     "SGOL": {
       "name": "abrdn Physical Gold Shares ETF",
       "lev": false,
       "category": "gold-commodity",
       "category_label": "Gold/commodity",
-      "cagr": 11.73,
-      "stddev": 16.64,
+      "cagr": 12.13,
+      "stddev": 16.67,
       "yield": 0.0,
       "ret22": 0.98,
       "prices": [
-        [
-          "2016-11-30",
-          11.41
-        ],
         [
           "2016-12-31",
           11.18
@@ -19993,28 +19989,28 @@
         ],
         [
           "2026-11-30",
-          34.58
+          34.5
+        ],
+        [
+          "2026-12-31",
+          35.83
         ]
       ],
       "description": "The Shares are intended to constitute a simple and cost-effective means of making an investment similar to an investment in gold. An investment in physical gold requires expensive and sometimes complicated arrangements in connection with the assay, transportation, warehousing and insurance of the metal. Although the Shares are not the exact equivalent of an investment in gold, they provide...",
       "inception": "2009-09-09",
       "expense_ratio": null,
-      "avg_volume": 2900611
+      "avg_volume": 2940747
     },
     "IAU": {
       "name": "iShares Gold Trust",
       "lev": false,
       "category": "gold-commodity",
       "category_label": "Gold/commodity",
-      "cagr": 11.7,
-      "stddev": 16.63,
+      "cagr": 12.1,
+      "stddev": 16.65,
       "yield": 0.0,
       "ret22": 0.96,
       "prices": [
-        [
-          "2016-11-30",
-          22.58
-        ],
         [
           "2016-12-31",
           22.16
@@ -20493,28 +20489,28 @@
         ],
         [
           "2026-11-30",
-          68.28
+          68.12
+        ],
+        [
+          "2026-12-31",
+          70.75
         ]
       ],
       "description": "The Trust seeks to reflect such performance before payment of the Trust\u2019s expenses and liabilities. It is not actively managed. The Trust does not engage in any activities designed to obtain a profit from, or to ameliorate losses caused by, changes in the price of gold. The advisor intends to constitute a simple and cost-effective means of making an investment similar to an investment in gold....",
       "inception": "2005-01-21",
       "expense_ratio": null,
-      "avg_volume": 5393711
+      "avg_volume": 5702144
     },
     "GLD": {
       "name": "SPDR Gold Shares",
       "lev": false,
       "category": "gold-commodity",
       "category_label": "Gold/commodity",
-      "cagr": 11.54,
-      "stddev": 16.69,
+      "cagr": 11.92,
+      "stddev": 16.71,
       "yield": 0.0,
       "ret22": 0.78,
       "prices": [
-        [
-          "2016-11-30",
-          111.75
-        ],
         [
           "2016-12-31",
           109.61
@@ -20993,28 +20989,28 @@
         ],
         [
           "2026-11-30",
-          332.94
+          332.15
+        ],
+        [
+          "2026-12-31",
+          344.94
         ]
       ],
       "description": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust is for the Shares to reflect the performance of the price of gold bullion, less the Trust\u2019s expenses. The Sponsor believes that, for many investors, the Shares represent a cost-effective investment...",
       "inception": "2004-11-18",
       "expense_ratio": null,
-      "avg_volume": 9475612
+      "avg_volume": 9404531
     },
     "DGRO": {
       "name": "iShares Core Dividend Growth ETF",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 13.47,
+      "cagr": 13.22,
       "stddev": 16.64,
-      "yield": 1.86,
+      "yield": 1.87,
       "ret22": -8.02,
       "prices": [
-        [
-          "2016-11-30",
-          22.65
-        ],
         [
           "2016-12-31",
           23.06
@@ -21493,28 +21489,28 @@
         ],
         [
           "2026-11-30",
-          80.16
+          79.93
+        ],
+        [
+          "2026-12-31",
+          79.96
         ]
       ],
       "description": "The fund seeks to track the investment results of the Morningstar\u00ae U.S. Dividend Growth IndexSM (the \u201cunderlying index\u201d), which is a dividend dollar-weighted index that seeks to measure the performance of U.S. companies selected based on a consistent history of growing dividends. The underlying index may include large-, mid- and small-capitalization companies.",
       "inception": "2014-06-10",
       "expense_ratio": null,
-      "avg_volume": 1637487
+      "avg_volume": 1660088
     },
     "VIG": {
       "name": "Vanguard Dividend Appreciation Index Fund ETF Shares",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 13.35,
+      "cagr": 13.08,
       "stddev": 16.11,
-      "yield": 1.48,
+      "yield": 1.49,
       "ret22": -9.5,
       "prices": [
-        [
-          "2016-11-30",
-          70.2
-        ],
         [
           "2016-12-31",
           71.02
@@ -21993,28 +21989,28 @@
         ],
         [
           "2026-11-30",
-          245.7
+          245.2
+        ],
+        [
+          "2026-12-31",
+          244.16
         ]
       ],
       "description": "The adviser employs an indexing investment approach designed to track the performance of the index, which consists of common stocks of companies that have a record of increasing dividends over time. The adviser attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same...",
       "inception": "2006-04-21",
       "expense_ratio": null,
-      "avg_volume": 1138692
+      "avg_volume": 1167906
     },
     "SCHD": {
       "name": "Schwab U.S. Dividend Equity ETF",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 13.25,
+      "cagr": 13.06,
       "stddev": 16.82,
       "yield": 2.97,
       "ret22": -3.23,
       "prices": [
-        [
-          "2016-11-30",
-          10.24
-        ],
         [
           "2016-12-31",
           10.47
@@ -22493,28 +22489,28 @@
         ],
         [
           "2026-11-30",
-          35.52
+          35.44
+        ],
+        [
+          "2026-12-31",
+          35.57
         ]
       ],
       "description": "To pursue its goal, the fund generally invests in stocks that are included in the index. The index is designed to measure the performance of high dividend yielding stocks issued by U.S. companies that have a record of consistently paying dividends, selected for fundamental strength relative to their peers, based on financial ratios. The fund will invest at least 90% of its net assets in these...",
       "inception": "2011-10-20",
       "expense_ratio": null,
-      "avg_volume": 24208166
+      "avg_volume": 24519517
     },
     "DLN": {
       "name": "WisdomTree U.S. LargeCap Dividend Fund",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 12.31,
-      "stddev": 16.19,
-      "yield": 1.81,
+      "cagr": 12.02,
+      "stddev": 16.18,
+      "yield": 1.82,
       "ret22": -4.1,
       "prices": [
-        [
-          "2016-11-30",
-          30.69
-        ],
         [
           "2016-12-31",
           31.52
@@ -22993,28 +22989,28 @@
         ],
         [
           "2026-11-30",
-          98.01
+          97.82
+        ],
+        [
+          "2026-12-31",
+          97.32
         ]
       ],
       "description": "The fund invests, at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is dividend weighted annually to reflect the proportionate share of the aggregate cash dividends each constituent company is projected to pay...",
       "inception": "2006-06-16",
       "expense_ratio": null,
-      "avg_volume": 144180
+      "avg_volume": 153801
     },
     "FDL": {
       "name": "First Trust Morningstar Dividend Leaders Index Fund",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 11.6,
+      "cagr": 11.48,
       "stddev": 17.24,
-      "yield": 3.63,
+      "yield": 3.6,
       "ret22": 6.12,
       "prices": [
-        [
-          "2016-11-30",
-          17.81
-        ],
         [
           "2016-12-31",
           18.35
@@ -23493,28 +23489,28 @@
         ],
         [
           "2026-11-30",
-          53.35
+          53.34
+        ],
+        [
+          "2026-12-31",
+          53.84
         ]
       ],
       "description": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to measure the performance of the 100 highest-yielding stocks that have a consistent record of dividend payment and have the ability to sustain their dividend payments. It is non-diversified.",
       "inception": "2006-03-09",
       "expense_ratio": null,
-      "avg_volume": 729530
+      "avg_volume": 742377
     },
     "VYM": {
       "name": "Vanguard High Dividend Yield Index Fund ETF Shares",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 11.36,
-      "stddev": 16.37,
+      "cagr": 11.09,
+      "stddev": 16.36,
       "yield": 2.29,
       "ret22": -0.9,
       "prices": [
-        [
-          "2016-11-30",
-          54.83
-        ],
         [
           "2016-12-31",
           56.45
@@ -23993,28 +23989,28 @@
         ],
         [
           "2026-11-30",
-          160.84
+          160.29
+        ],
+        [
+          "2026-12-31",
+          160.3
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the the Target Index, which consists of common stocks of companies that pay dividends that generally are higher than average (excluding real estate investment trusts (\u201cREITs\u201d)). Under normal circumstances, it invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in...",
       "inception": "2006-11-10",
       "expense_ratio": null,
-      "avg_volume": 1185382
+      "avg_volume": 1161487
     },
     "NOBL": {
       "name": "ProShares S&P 500 Dividend Aristocrats ETF",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 10.84,
-      "stddev": 16.72,
-      "yield": 1.94,
+      "cagr": 10.69,
+      "stddev": 16.71,
+      "yield": 1.92,
       "ret22": -6.01,
       "prices": [
-        [
-          "2016-11-30",
-          21.65
-        ],
         [
           "2016-12-31",
           21.94
@@ -24493,28 +24489,28 @@
         ],
         [
           "2026-11-30",
-          60.62
+          60.55
+        ],
+        [
+          "2026-12-31",
+          60.97
         ]
       ],
       "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should track the performance of the index. The index is designed to measure the performance of companies in the S&P 500 Index that have consistently increased dividends each year for at least 25 years. Under normal circumstances, it will invest at least 80% of its total assets in components of the index...",
       "inception": "2013-10-09",
       "expense_ratio": null,
-      "avg_volume": 1295088
+      "avg_volume": 1370019
     },
     "HDV": {
       "name": "iShares Core High Dividend ETF",
       "lev": false,
       "category": "dividend",
       "category_label": "Dividend-focused",
-      "cagr": 10.57,
+      "cagr": 10.52,
       "stddev": 15.84,
-      "yield": 3.36,
+      "yield": 3.32,
       "ret22": 6.84,
       "prices": [
-        [
-          "2016-11-30",
-          11.16
-        ],
         [
           "2016-12-31",
           11.52
@@ -24993,28 +24989,28 @@
         ],
         [
           "2026-11-30",
-          30.5
+          30.42
+        ],
+        [
+          "2026-12-31",
+          30.77
         ]
       ],
       "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is comprised of qualified income paying securities that are screened for superior company quality and financial health as...",
       "inception": "2011-03-29",
       "expense_ratio": null,
-      "avg_volume": 4711906
+      "avg_volume": 4848514
     },
     "ACWI": {
       "name": "iShares MSCI ACWI ETF",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 12.04,
+      "cagr": 11.67,
       "stddev": 17.26,
-      "yield": 1.48,
+      "yield": 1.5,
       "ret22": -18.82,
       "prices": [
-        [
-          "2016-11-30",
-          48.67
-        ],
         [
           "2016-12-31",
           49.62
@@ -25493,28 +25489,28 @@
         ],
         [
           "2026-11-30",
-          151.69
+          151.55
+        ],
+        [
+          "2026-12-31",
+          150.13
         ]
       ],
-      "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted market capitalization weighted index designed to measure the combined equity market performance of developed...",
+      "description": "The fund seeks to track the investment results of the MSCI ACWI (the \u201cunderlying index\u201d), which is a free float-adjusted market capitalization-weighted index designed to measure the combined equity market performance of developed and emerging markets countries. The underlying index may include large- and mid-capitalization companies.",
       "inception": "2008-03-26",
       "expense_ratio": null,
-      "avg_volume": 2610620
+      "avg_volume": 2744450
     },
     "VYMI": {
       "name": "Vanguard International High Dividend Yield Index Fund ETF Shares",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 10.47,
-      "stddev": 16.56,
-      "yield": 3.76,
+      "cagr": 10.12,
+      "stddev": 16.55,
+      "yield": 3.74,
       "ret22": -7.67,
       "prices": [
-        [
-          "2016-11-30",
-          36.56
-        ],
         [
           "2016-12-31",
           37.65
@@ -25993,28 +25989,28 @@
         ],
         [
           "2026-11-30",
-          98.94
+          98.88
+        ],
+        [
+          "2026-12-31",
+          99.43
         ]
       ],
       "description": "Under normal circumstances,the fund invests at least 80% of its net assets,plus the amount of any borrowings for investment purposes,in the stocks that make up the target index.",
       "inception": "2016-02-25",
       "expense_ratio": null,
-      "avg_volume": 957292
+      "avg_volume": 962250
     },
     "SCHF": {
       "name": "Schwab International Equity ETF",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 9.7,
+      "cagr": 9.48,
       "stddev": 17.23,
-      "yield": 3.23,
+      "yield": 3.2,
       "ret22": -15.34,
       "prices": [
-        [
-          "2016-11-30",
-          10.34
-        ],
         [
           "2016-12-31",
           10.59
@@ -26493,28 +26489,28 @@
         ],
         [
           "2026-11-30",
-          26.08
+          26.07
+        ],
+        [
+          "2026-12-31",
+          26.33
         ]
       ],
       "description": "The index is comprised of large and mid capitalization companies in developed countries outside the United States, as defined by the index provider. The index defines the large and mid capitalization universe as approximately the top 90% of the eligible universe. The fund will invest at least 90% of its net assets in stocks, including depositary receipts representing securities of the index;...",
       "inception": "2009-11-03",
       "expense_ratio": null,
-      "avg_volume": 10472504
+      "avg_volume": 11142865
     },
     "VEA": {
       "name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 9.62,
-      "stddev": 17.39,
-      "yield": 2.54,
+      "cagr": 9.42,
+      "stddev": 17.38,
+      "yield": 2.51,
       "ret22": -15.85,
       "prices": [
-        [
-          "2016-11-30",
-          26.8
-        ],
         [
           "2016-12-31",
           27.46
@@ -26993,528 +26989,28 @@
         ],
         [
           "2026-11-30",
-          67.11
+          67.03
+        ],
+        [
+          "2026-12-31",
+          67.82
         ]
       ],
       "description": "The fund employs an indexing investment approach designed to track the performance of the FTSE Developed All Cap ex U.S. Index, a market-capitalization-weighted index that is made up of approximately 3,957 common stocks of large-, mid-, and small-cap companies located in Canada and the major markets of Europe and the Pacific region. The Advisor attempts to replicate the target index by...",
       "inception": "2007-07-20",
       "expense_ratio": null,
-      "avg_volume": 11045198
-    },
-    "VEU": {
-      "name": "Vanguard FTSE All-World ex-US Index Fund ETF Shares",
-      "lev": false,
-      "category": "international",
-      "category_label": "International",
-      "cagr": 9.16,
-      "stddev": 17.25,
-      "yield": 2.5,
-      "ret22": -16.13,
-      "prices": [
-        [
-          "2016-11-30",
-          32.69
-        ],
-        [
-          "2016-12-31",
-          33.32
-        ],
-        [
-          "2017-01-31",
-          34.7
-        ],
-        [
-          "2017-02-28",
-          35.14
-        ],
-        [
-          "2017-03-31",
-          36.19
-        ],
-        [
-          "2017-04-30",
-          36.95
-        ],
-        [
-          "2017-05-31",
-          38.07
-        ],
-        [
-          "2017-06-30",
-          38.27
-        ],
-        [
-          "2017-07-31",
-          39.56
-        ],
-        [
-          "2017-08-31",
-          39.81
-        ],
-        [
-          "2017-09-30",
-          40.54
-        ],
-        [
-          "2017-10-31",
-          41.33
-        ],
-        [
-          "2017-11-30",
-          41.6
-        ],
-        [
-          "2017-12-31",
-          42.45
-        ],
-        [
-          "2018-01-31",
-          44.87
-        ],
-        [
-          "2018-02-28",
-          42.49
-        ],
-        [
-          "2018-03-31",
-          42.3
-        ],
-        [
-          "2018-04-30",
-          42.54
-        ],
-        [
-          "2018-05-31",
-          41.7
-        ],
-        [
-          "2018-06-30",
-          40.81
-        ],
-        [
-          "2018-07-31",
-          41.99
-        ],
-        [
-          "2018-08-31",
-          41.01
-        ],
-        [
-          "2018-09-30",
-          41.19
-        ],
-        [
-          "2018-10-31",
-          37.77
-        ],
-        [
-          "2018-11-30",
-          38.32
-        ],
-        [
-          "2018-12-31",
-          36.43
-        ],
-        [
-          "2019-01-31",
-          39.19
-        ],
-        [
-          "2019-02-28",
-          39.83
-        ],
-        [
-          "2019-03-31",
-          40.23
-        ],
-        [
-          "2019-04-30",
-          41.37
-        ],
-        [
-          "2019-05-31",
-          39.08
-        ],
-        [
-          "2019-06-30",
-          41.38
-        ],
-        [
-          "2019-07-31",
-          40.63
-        ],
-        [
-          "2019-08-31",
-          39.64
-        ],
-        [
-          "2019-09-30",
-          40.76
-        ],
-        [
-          "2019-10-31",
-          42.16
-        ],
-        [
-          "2019-11-30",
-          42.61
-        ],
-        [
-          "2019-12-31",
-          44.38
-        ],
-        [
-          "2020-01-31",
-          42.87
-        ],
-        [
-          "2020-02-29",
-          40.04
-        ],
-        [
-          "2020-03-31",
-          33.98
-        ],
-        [
-          "2020-04-30",
-          36.29
-        ],
-        [
-          "2020-05-31",
-          37.99
-        ],
-        [
-          "2020-06-30",
-          39.65
-        ],
-        [
-          "2020-07-31",
-          41.21
-        ],
-        [
-          "2020-08-31",
-          43.02
-        ],
-        [
-          "2020-09-30",
-          42.29
-        ],
-        [
-          "2020-10-31",
-          41.42
-        ],
-        [
-          "2020-11-30",
-          46.64
-        ],
-        [
-          "2020-12-31",
-          49.31
-        ],
-        [
-          "2021-01-31",
-          49.49
-        ],
-        [
-          "2021-02-28",
-          50.52
-        ],
-        [
-          "2021-03-31",
-          51.4
-        ],
-        [
-          "2021-04-30",
-          52.73
-        ],
-        [
-          "2021-05-31",
-          54.39
-        ],
-        [
-          "2021-06-30",
-          54.13
-        ],
-        [
-          "2021-07-31",
-          53.36
-        ],
-        [
-          "2021-08-31",
-          54.18
-        ],
-        [
-          "2021-09-30",
-          52.36
-        ],
-        [
-          "2021-10-31",
-          53.8
-        ],
-        [
-          "2021-11-30",
-          51.49
-        ],
-        [
-          "2021-12-31",
-          53.38
-        ],
-        [
-          "2022-01-31",
-          52.1
-        ],
-        [
-          "2022-02-28",
-          50.51
-        ],
-        [
-          "2022-03-31",
-          50.26
-        ],
-        [
-          "2022-04-30",
-          47.0
-        ],
-        [
-          "2022-05-31",
-          47.77
-        ],
-        [
-          "2022-06-30",
-          44.11
-        ],
-        [
-          "2022-07-31",
-          45.61
-        ],
-        [
-          "2022-08-31",
-          43.6
-        ],
-        [
-          "2022-09-30",
-          39.38
-        ],
-        [
-          "2022-10-31",
-          40.72
-        ],
-        [
-          "2022-11-30",
-          46.08
-        ],
-        [
-          "2022-12-31",
-          45.07
-        ],
-        [
-          "2023-01-31",
-          48.98
-        ],
-        [
-          "2023-02-28",
-          46.84
-        ],
-        [
-          "2023-03-31",
-          48.17
-        ],
-        [
-          "2023-04-30",
-          49.08
-        ],
-        [
-          "2023-05-31",
-          47.4
-        ],
-        [
-          "2023-06-30",
-          49.55
-        ],
-        [
-          "2023-07-31",
-          51.42
-        ],
-        [
-          "2023-08-31",
-          49.16
-        ],
-        [
-          "2023-09-30",
-          47.5
-        ],
-        [
-          "2023-10-31",
-          45.98
-        ],
-        [
-          "2023-11-30",
-          49.76
-        ],
-        [
-          "2023-12-31",
-          52.21
-        ],
-        [
-          "2024-01-31",
-          51.34
-        ],
-        [
-          "2024-02-29",
-          52.97
-        ],
-        [
-          "2024-03-31",
-          54.74
-        ],
-        [
-          "2024-04-30",
-          53.37
-        ],
-        [
-          "2024-05-31",
-          55.48
-        ],
-        [
-          "2024-06-30",
-          55.16
-        ],
-        [
-          "2024-07-31",
-          56.56
-        ],
-        [
-          "2024-08-31",
-          58.02
-        ],
-        [
-          "2024-09-30",
-          59.5
-        ],
-        [
-          "2024-10-31",
-          56.8
-        ],
-        [
-          "2024-11-30",
-          56.58
-        ],
-        [
-          "2024-12-31",
-          55.11
-        ],
-        [
-          "2025-01-31",
-          56.99
-        ],
-        [
-          "2025-02-28",
-          58.17
-        ],
-        [
-          "2025-03-31",
-          58.41
-        ],
-        [
-          "2025-04-30",
-          60.02
-        ],
-        [
-          "2025-05-31",
-          62.81
-        ],
-        [
-          "2025-06-30",
-          65.19
-        ],
-        [
-          "2025-07-31",
-          64.59
-        ],
-        [
-          "2025-08-31",
-          67.26
-        ],
-        [
-          "2025-09-30",
-          69.56
-        ],
-        [
-          "2025-10-31",
-          70.81
-        ],
-        [
-          "2025-11-30",
-          71.11
-        ],
-        [
-          "2025-12-31",
-          72.94
-        ],
-        [
-          "2026-01-31",
-          77.07
-        ],
-        [
-          "2026-02-28",
-          81.13
-        ],
-        [
-          "2026-03-31",
-          74.58
-        ],
-        [
-          "2026-04-30",
-          80.36
-        ],
-        [
-          "2026-05-31",
-          83.41
-        ],
-        [
-          "2026-06-30",
-          83.55
-        ],
-        [
-          "2026-07-31",
-          82.66
-        ],
-        [
-          "2026-08-31",
-          85.05
-        ],
-        [
-          "2026-09-30",
-          82.97
-        ],
-        [
-          "2026-10-31",
-          80.57
-        ],
-        [
-          "2026-11-30",
-          78.5
-        ]
-      ],
-      "description": "The fund employs an indexing investment approach designed to track the performance of the FTSE All-World ex US Index. The advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same proportion as its weighting in the index.",
-      "inception": "2007-03-02",
-      "expense_ratio": null,
-      "avg_volume": 2975653
+      "avg_volume": 11281249
     },
     "IEFA": {
       "name": "iShares Core MSCI EAFE ETF",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 9.11,
+      "cagr": 8.93,
       "stddev": 17.15,
-      "yield": 3.52,
+      "yield": 3.48,
       "ret22": -15.72,
       "prices": [
-        [
-          "2016-11-30",
-          39.1
-        ],
         [
           "2016-12-31",
           40.11
@@ -27993,28 +27489,528 @@
         ],
         [
           "2026-11-30",
-          93.49
+          93.46
+        ],
+        [
+          "2026-12-31",
+          94.58
         ]
       ],
-      "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure large-, mid- and small-capitalization equity market performance and includes stocks from Europe, Australasia and...",
+      "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure large-, mid- and small-capitalization equity market performance aavnd includes stocks from Europe, Australasia...",
       "inception": "2012-10-18",
       "expense_ratio": null,
-      "avg_volume": 10406758
+      "avg_volume": 10694044
+    },
+    "VEU": {
+      "name": "Vanguard FTSE All-World ex-US Index Fund ETF Shares",
+      "lev": false,
+      "category": "international",
+      "category_label": "International",
+      "cagr": 8.86,
+      "stddev": 17.25,
+      "yield": 2.5,
+      "ret22": -16.13,
+      "prices": [
+        [
+          "2016-12-31",
+          33.32
+        ],
+        [
+          "2017-01-31",
+          34.7
+        ],
+        [
+          "2017-02-28",
+          35.14
+        ],
+        [
+          "2017-03-31",
+          36.19
+        ],
+        [
+          "2017-04-30",
+          36.95
+        ],
+        [
+          "2017-05-31",
+          38.07
+        ],
+        [
+          "2017-06-30",
+          38.27
+        ],
+        [
+          "2017-07-31",
+          39.56
+        ],
+        [
+          "2017-08-31",
+          39.81
+        ],
+        [
+          "2017-09-30",
+          40.54
+        ],
+        [
+          "2017-10-31",
+          41.33
+        ],
+        [
+          "2017-11-30",
+          41.6
+        ],
+        [
+          "2017-12-31",
+          42.45
+        ],
+        [
+          "2018-01-31",
+          44.87
+        ],
+        [
+          "2018-02-28",
+          42.49
+        ],
+        [
+          "2018-03-31",
+          42.3
+        ],
+        [
+          "2018-04-30",
+          42.54
+        ],
+        [
+          "2018-05-31",
+          41.7
+        ],
+        [
+          "2018-06-30",
+          40.81
+        ],
+        [
+          "2018-07-31",
+          41.99
+        ],
+        [
+          "2018-08-31",
+          41.01
+        ],
+        [
+          "2018-09-30",
+          41.19
+        ],
+        [
+          "2018-10-31",
+          37.77
+        ],
+        [
+          "2018-11-30",
+          38.32
+        ],
+        [
+          "2018-12-31",
+          36.43
+        ],
+        [
+          "2019-01-31",
+          39.19
+        ],
+        [
+          "2019-02-28",
+          39.83
+        ],
+        [
+          "2019-03-31",
+          40.23
+        ],
+        [
+          "2019-04-30",
+          41.37
+        ],
+        [
+          "2019-05-31",
+          39.08
+        ],
+        [
+          "2019-06-30",
+          41.38
+        ],
+        [
+          "2019-07-31",
+          40.63
+        ],
+        [
+          "2019-08-31",
+          39.64
+        ],
+        [
+          "2019-09-30",
+          40.76
+        ],
+        [
+          "2019-10-31",
+          42.16
+        ],
+        [
+          "2019-11-30",
+          42.61
+        ],
+        [
+          "2019-12-31",
+          44.38
+        ],
+        [
+          "2020-01-31",
+          42.87
+        ],
+        [
+          "2020-02-29",
+          40.04
+        ],
+        [
+          "2020-03-31",
+          33.98
+        ],
+        [
+          "2020-04-30",
+          36.29
+        ],
+        [
+          "2020-05-31",
+          37.99
+        ],
+        [
+          "2020-06-30",
+          39.65
+        ],
+        [
+          "2020-07-31",
+          41.21
+        ],
+        [
+          "2020-08-31",
+          43.02
+        ],
+        [
+          "2020-09-30",
+          42.29
+        ],
+        [
+          "2020-10-31",
+          41.42
+        ],
+        [
+          "2020-11-30",
+          46.64
+        ],
+        [
+          "2020-12-31",
+          49.31
+        ],
+        [
+          "2021-01-31",
+          49.49
+        ],
+        [
+          "2021-02-28",
+          50.52
+        ],
+        [
+          "2021-03-31",
+          51.4
+        ],
+        [
+          "2021-04-30",
+          52.73
+        ],
+        [
+          "2021-05-31",
+          54.39
+        ],
+        [
+          "2021-06-30",
+          54.13
+        ],
+        [
+          "2021-07-31",
+          53.36
+        ],
+        [
+          "2021-08-31",
+          54.18
+        ],
+        [
+          "2021-09-30",
+          52.36
+        ],
+        [
+          "2021-10-31",
+          53.8
+        ],
+        [
+          "2021-11-30",
+          51.49
+        ],
+        [
+          "2021-12-31",
+          53.38
+        ],
+        [
+          "2022-01-31",
+          52.1
+        ],
+        [
+          "2022-02-28",
+          50.51
+        ],
+        [
+          "2022-03-31",
+          50.26
+        ],
+        [
+          "2022-04-30",
+          47.0
+        ],
+        [
+          "2022-05-31",
+          47.77
+        ],
+        [
+          "2022-06-30",
+          44.11
+        ],
+        [
+          "2022-07-31",
+          45.61
+        ],
+        [
+          "2022-08-31",
+          43.6
+        ],
+        [
+          "2022-09-30",
+          39.38
+        ],
+        [
+          "2022-10-31",
+          40.72
+        ],
+        [
+          "2022-11-30",
+          46.08
+        ],
+        [
+          "2022-12-31",
+          45.07
+        ],
+        [
+          "2023-01-31",
+          48.98
+        ],
+        [
+          "2023-02-28",
+          46.84
+        ],
+        [
+          "2023-03-31",
+          48.17
+        ],
+        [
+          "2023-04-30",
+          49.08
+        ],
+        [
+          "2023-05-31",
+          47.4
+        ],
+        [
+          "2023-06-30",
+          49.55
+        ],
+        [
+          "2023-07-31",
+          51.42
+        ],
+        [
+          "2023-08-31",
+          49.16
+        ],
+        [
+          "2023-09-30",
+          47.5
+        ],
+        [
+          "2023-10-31",
+          45.98
+        ],
+        [
+          "2023-11-30",
+          49.76
+        ],
+        [
+          "2023-12-31",
+          52.21
+        ],
+        [
+          "2024-01-31",
+          51.34
+        ],
+        [
+          "2024-02-29",
+          52.97
+        ],
+        [
+          "2024-03-31",
+          54.74
+        ],
+        [
+          "2024-04-30",
+          53.37
+        ],
+        [
+          "2024-05-31",
+          55.48
+        ],
+        [
+          "2024-06-30",
+          55.16
+        ],
+        [
+          "2024-07-31",
+          56.56
+        ],
+        [
+          "2024-08-31",
+          58.02
+        ],
+        [
+          "2024-09-30",
+          59.5
+        ],
+        [
+          "2024-10-31",
+          56.8
+        ],
+        [
+          "2024-11-30",
+          56.58
+        ],
+        [
+          "2024-12-31",
+          55.11
+        ],
+        [
+          "2025-01-31",
+          56.99
+        ],
+        [
+          "2025-02-28",
+          58.17
+        ],
+        [
+          "2025-03-31",
+          58.41
+        ],
+        [
+          "2025-04-30",
+          60.02
+        ],
+        [
+          "2025-05-31",
+          62.81
+        ],
+        [
+          "2025-06-30",
+          65.19
+        ],
+        [
+          "2025-07-31",
+          64.59
+        ],
+        [
+          "2025-08-31",
+          67.26
+        ],
+        [
+          "2025-09-30",
+          69.56
+        ],
+        [
+          "2025-10-31",
+          70.81
+        ],
+        [
+          "2025-11-30",
+          71.11
+        ],
+        [
+          "2025-12-31",
+          72.94
+        ],
+        [
+          "2026-01-31",
+          77.07
+        ],
+        [
+          "2026-02-28",
+          81.13
+        ],
+        [
+          "2026-03-31",
+          74.58
+        ],
+        [
+          "2026-04-30",
+          80.36
+        ],
+        [
+          "2026-05-31",
+          83.41
+        ],
+        [
+          "2026-06-30",
+          83.55
+        ],
+        [
+          "2026-07-31",
+          82.66
+        ],
+        [
+          "2026-08-31",
+          85.05
+        ],
+        [
+          "2026-09-30",
+          82.97
+        ],
+        [
+          "2026-10-31",
+          80.57
+        ],
+        [
+          "2026-11-30",
+          78.45
+        ],
+        [
+          "2026-12-31",
+          78.46
+        ]
+      ],
+      "description": "The fund employs an indexing investment approach designed to track the performance of the FTSE All-World ex US Index. The advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same proportion as its weighting in the index.",
+      "inception": "2007-03-02",
+      "expense_ratio": null,
+      "avg_volume": 3040885
     },
     "EFA": {
       "name": "iShares MSCI EAFE ETF",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 9.04,
-      "stddev": 17.12,
-      "yield": 3.35,
+      "cagr": 8.84,
+      "stddev": 17.11,
+      "yield": 3.31,
       "ret22": -14.94,
       "prices": [
-        [
-          "2016-11-30",
-          42.3
-        ],
         [
           "2016-12-31",
           43.44
@@ -28493,28 +28489,28 @@
         ],
         [
           "2026-11-30",
-          100.46
+          100.43
+        ],
+        [
+          "2026-12-31",
+          101.64
         ]
       ],
-      "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted, market capitalization-weighted index designed to measure large- and mid-capitalization equity market...",
+      "description": "The fund seeks to track the investment results of the MSCI EAFE Index (the \u201cunderlying index\u201d), which has been developed by MSCI Inc. (the \u201cindex provider\u201d or \u201cMSCI\u201d). The underlying index is a free float-adjusted, market capitalization-weighted index designed to measure large- and mid-capitalization equity market performance of developed markets outside of the U.S. and Canada. The underlying...",
       "inception": "2001-08-14",
       "expense_ratio": null,
-      "avg_volume": 14521501
+      "avg_volume": 15176379
     },
     "IXUS": {
       "name": "iShares Core MSCI Total International Stock ETF",
       "lev": false,
       "category": "international",
       "category_label": "International",
-      "cagr": 9.02,
+      "cagr": 8.75,
       "stddev": 17.15,
       "yield": 3.12,
       "ret22": -16.9,
       "prices": [
-        [
-          "2016-11-30",
-          37.82
-        ],
         [
           "2016-12-31",
           38.52
@@ -28993,28 +28989,28 @@
         ],
         [
           "2026-11-30",
-          89.71
+          89.61
+        ],
+        [
+          "2026-12-31",
+          89.72
         ]
       ],
-      "description": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted market capitalization weighted index designed to measure the combined equity market performance of developed...",
+      "description": "The fund seeks to track the investment results of the MSCI ACWI ex USA IMI (the \u201cunderlying index\u201d), which is a free float-adjusted market capitalization-weighted index designed to measure the combined equity market performance of developed and emerging markets countries, excluding the U.S. The underlying index may include large-, mid- and small-capitalization companies.",
       "inception": "2012-10-18",
       "expense_ratio": null,
-      "avg_volume": 2446353
+      "avg_volume": 2630869
     },
     "FLOT": {
       "name": "iShares Floating Rate Bond ETF",
       "lev": false,
       "category": "cash-equivalent",
       "category_label": "Cash equivalents",
-      "cagr": 3.13,
-      "stddev": 4.14,
-      "yield": 4.24,
+      "cagr": 3.1,
+      "stddev": 4.15,
+      "yield": 3.87,
       "ret22": 1.32,
       "prices": [
-        [
-          "2016-11-30",
-          37.46
-        ],
         [
           "2016-12-31",
           37.53
@@ -29493,28 +29489,28 @@
         ],
         [
           "2026-11-30",
-          50.99
+          50.97
+        ],
+        [
+          "2026-12-31",
+          50.85
         ]
       ],
       "description": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index.",
       "inception": "2011-06-14",
       "expense_ratio": null,
-      "avg_volume": 2227944
+      "avg_volume": 2209653
     },
     "NEAR": {
       "name": "iShares Short Duration Bond Active ETF",
       "lev": false,
       "category": "cash-equivalent",
       "category_label": "Cash equivalents",
-      "cagr": 2.84,
+      "cagr": 2.79,
       "stddev": 2.52,
-      "yield": 4.52,
+      "yield": 4.18,
       "ret22": 0.43,
       "prices": [
-        [
-          "2016-11-30",
-          37.76
-        ],
         [
           "2016-12-31",
           37.82
@@ -29993,13 +29989,17 @@
         ],
         [
           "2026-11-30",
-          49.94
+          49.93
+        ],
+        [
+          "2026-12-31",
+          49.74
         ]
       ],
       "description": "The fund seeks to achieve its investment objective by investing, under normal circumstances, at least 80% of its net assets in a portfolio of U.S. dollar-denominated investment-grade fixed-income securities. Under normal circumstances, the effective duration of its portfolio is expected to be three year or less, as calculated by the management team. It is an actively managed exchange-traded...",
       "inception": "2013-09-25",
       "expense_ratio": null,
-      "avg_volume": 911595
+      "avg_volume": 915065
     },
     "CASH": {
       "name": "Cash / HYSA",
