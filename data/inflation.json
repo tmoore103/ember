@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-15",
-  "data_through": "2026-11-01",
-  "true_inflation_yoy": 3.48,
+  "as_of": "2026-12-16",
+  "data_through": "2026-11-30",
+  "true_inflation_yoy": 3.52,
   "bls_cpi_yoy": 3.73,
   "bls_cpi_as_of": "2026-11-01",
-  "gap": -0.25,
+  "gap": -0.21,
   "components": [
     {
       "name": "Shelter",
       "weight": 0.23,
-      "yoy": 3.03,
-      "contribution": 0.7,
+      "yoy": 3.2,
+      "contribution": 0.74,
       "source": "Zillow Observed Rent Index (ZORI), national, smoothed seasonally adjusted",
       "note": "Real market-rate rents tracked from millions of Zillow rental listings, replacing BLS's Owners' Equivalent Rent which lags by 6-12 months. Weight matches Truflation's published 23.2% housing weight (BLS-CEX uses 33% \u2014 we believe Truflation's weight better reflects current consumer expenditure).",
-      "as_of": "2026-10-31"
+      "as_of": "2026-11-30"
     },
     {
       "name": "Food",
@@ -140,7 +140,7 @@
     },
     {
       "date": "2022-07",
-      "ember": 10.67,
+      "ember": 10.66,
       "bls": 8.46
     },
     {
@@ -195,12 +195,12 @@
     },
     {
       "date": "2023-06",
-      "ember": 2.37,
+      "ember": 2.38,
       "bls": 3.07
     },
     {
       "date": "2023-07",
-      "ember": 2.25,
+      "ember": 2.24,
       "bls": 3.29
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "date": "2024-05",
-      "ember": 2.45,
+      "ember": 2.44,
       "bls": 3.24
     },
     {
@@ -320,7 +320,7 @@
     },
     {
       "date": "2025-07",
-      "ember": 2.26,
+      "ember": 2.25,
       "bls": 2.74
     },
     {
@@ -335,27 +335,27 @@
     },
     {
       "date": "2025-11",
-      "ember": 2.42,
+      "ember": 2.41,
       "bls": 2.7
     },
     {
       "date": "2025-12",
-      "ember": 2.25,
+      "ember": 2.24,
       "bls": 2.65
     },
     {
       "date": "2026-01",
-      "ember": 1.95,
+      "ember": 1.94,
       "bls": 2.39
     },
     {
       "date": "2026-02",
-      "ember": 1.98,
+      "ember": 1.96,
       "bls": 2.43
     },
     {
       "date": "2026-03",
-      "ember": 2.96,
+      "ember": 2.95,
       "bls": 3.29
     },
     {
@@ -375,17 +375,17 @@
     },
     {
       "date": "2026-07",
-      "ember": 3.02,
+      "ember": 3.01,
       "bls": 3.3
     },
     {
       "date": "2026-08",
-      "ember": 3.14,
+      "ember": 3.13,
       "bls": 3.35
     },
     {
       "date": "2026-09",
-      "ember": 3.54,
+      "ember": 3.53,
       "bls": 3.72
     },
     {
